@@ -4,6 +4,5 @@ The following is not final.
 **Issue tracker:** GitHub issues<br/>
 **Wiki:** GitHub wiki<br/>
 **CI:** Travis<br/><br/>
-
 **Frontend:** React<br/>
 **Backend:** NodeJs
