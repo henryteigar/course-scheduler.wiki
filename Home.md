@@ -1,4 +1,3 @@
-![](https://image.ibb.co/dVkuJa/Test.png)
 **Course Scheduler** for students in University of Tartu.
 
 ## Contents
