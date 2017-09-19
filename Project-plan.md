@@ -7,5 +7,5 @@ There are still some preferences among our team members:
   
 **Henry Teigar** - Full stack developer and designer  
 **Miron Storožev** - Full stack developer and designer  
-**Janar Saks** - Back end developer, tester  
 **Karl Veskus** - Full stack developer, tester   
+**Janar Saks** - Back end developer, tester  
