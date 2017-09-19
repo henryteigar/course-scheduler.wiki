@@ -12,4 +12,4 @@ There are still some preferences among our team members:
 
 ### Communication means  
 
-The main communication is done with Slack, both among the team members and client. Also there will be regular face to face meetups with client.
+We mainly use Slack to communicate with team members and the client. Also there will be regular face to face meetups with client.
