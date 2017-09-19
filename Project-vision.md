@@ -1,1 +1,1 @@
-.
+The main goal for this project is to streamline the student experience when selecting and making time schedule for classes in ÕIS 2 (project that is scheduled to launch next fall). At this point our software will be standalone web application and should have a partial integration also with current ÕIS but enough modularity to easily integrate with ÕIS 2. 
