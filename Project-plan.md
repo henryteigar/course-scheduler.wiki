@@ -4,6 +4,7 @@ As the project evolves, the roles also change. For example at the beginning ther
 There are still some preferences among our team members:  
 
 **Our team**  
+  
 **Henry Teigar** - Full stack developer and designer  
 **Miron Storožev** - Full stack developer and designer  
 **Janar Saks** - Back end developer, tester  
