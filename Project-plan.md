@@ -9,3 +9,7 @@ There are still some preferences among our team members:
 **Miron Storožev** - Full stack developer, designer  
 **Karl Veskus** - Full stack developer, tester   
 **Janar Saks** - Back end developer, tester  
+
+### Communication means  
+
+We mainly use slack to communicate with team members and client. Also there will be regular face to face meetups with client.
