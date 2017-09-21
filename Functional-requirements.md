@@ -9,7 +9,7 @@ As of now, we have only one user role: "Student". There is a possibility that ad
      * Subject EAP count
      * Lecturer
      * Lecture and practice times
-     * Info about maximum number of students and current registered number of students.
+     * Info about maximum number of students and current registered number of students.  
    ii. Student may add additional filters to make a more detailed search
 3. Student should be able to register to courses open for registration.  
 4. Student should be able to unregister from courses  
