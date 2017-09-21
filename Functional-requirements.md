@@ -10,7 +10,7 @@ As of now, we have only one user role: "Student". There is a possibility that ad
      * Lecturer
      * Lecture and practice times
      * Info about maximum number of students and current registered number of students.  
-   ii. Student may add additional filters to make a more detailed search
+  ii. Student may add additional filters to make a more detailed search
 3. Student should be able to register to courses open for registration.  
 4. Student should be able to unregister from courses  
 5. Student should be able to add courses to the draft timetable*  
