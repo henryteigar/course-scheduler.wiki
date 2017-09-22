@@ -5,6 +5,7 @@ As of now, we have only one user role: "Student". There is a possibility that ad
 1. Student should be able to log into our system with their current UT (ÕIS 1) credentials.
 2. Student should be able to search courses from UT database  
    + Search result should contain the following information about every course:
+      * Course formal code
       * Name of the course
       * Subject EAP count
       * Lecturer
