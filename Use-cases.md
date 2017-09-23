@@ -1,4 +1,4 @@
-.## Use Case 1
+## Use Case 1
 ### Description
 Student should be able to log into our system with their current UT (ÕIS 1) credentials.
 
