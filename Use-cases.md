@@ -3,7 +3,7 @@
 Student should be able to log into our system with their current UT (ÕIS 1) credentials.
 
 #### Preconditions
-User is on log in page
+* User is on log in page
 
 #### Primary actor
 User (Student)
@@ -21,8 +21,8 @@ User (Student)
 Student should be able to register to courses open for registration
 
 #### Preconditions
-User is logged in ÕIS 2 and on registration page with available subjects.
-Subject is available for registration
+* User is logged in ÕIS 2 and on registration page with available subjects.
+* Subject is available for registration
 
 #### Primary actor
 User (Student)
@@ -40,8 +40,8 @@ User (Student)
 Student should be able to unregister from courses
 
 #### Preconditions
-1. User has courses registration window opened.
-2. User is registered for course he wants to unregister
+* User has courses registration window opened.
+* User is registered for course he wants to unregister
 
 #### Primary actor
 User (Student)
@@ -65,8 +65,8 @@ User (Student)
 #### Description
 Student should be able to add courses to the draft timetable
 #### Preconditions
-1. User is logged in ÕIS 2 and on registration page with available subjects.
-2. Subject is available for registration
+* User is logged in ÕIS 2 and on registration page with available subjects.
+* Subject is available for registration
 #### Primary actor
 User (Student)
 #### Main scenario
@@ -82,9 +82,9 @@ no alternative scenarios
 Student should be able to register to all courses in draft timetable at the same time.
 
 #### Preconditions
-1. User is on registration page
-2. User has selected subjects he wants to register for
-3. User has selected subjects in draft timetable
+* User is on registration page
+* User has selected subjects he wants to register for
+* User has selected subjects in draft timetable
 
 #### Primary actor
 User (Student)
