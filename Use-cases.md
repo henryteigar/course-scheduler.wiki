@@ -17,16 +17,17 @@ User (Student)
 #### Description
 Student should be able to register to courses open for registration
 #### Preconditions
-* User is logged in ÕIS 2 and on registration page with available subjects.
-* Subject is available for registration
+* User is logged in ÕIS 2 and is on registration page with available courses.
+* Course is available for registration
 #### Primary actor
 User (Student)
 #### Main scenario
-1. User selects subject that he wants to register from subject list by clicking on corresponding checkbox.
+1. User selects a course he wants to register to from a courses list by clicking on a corresponding checkbox.
 2. User clicks on "register to selected courses" button
 3. User is registered to subject.
 #### Alternative scenarios
 * User can also add subject to draft timetable by clicking "add course to draft table" button. ([UC-4](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-4))
+
 
 ## Use Case 3
 #### Description
@@ -48,7 +49,7 @@ User (Student)
 8. User clicks on "yes" button
 9. User is removed from registered course.
 #### Alternative scenarios
-* If user clicks "no" or "cancel" in confirmation window, confirmation window is closed and he is redirected back to subjects list menu
+* If user clicks "no" in confirmation window, confirmation window is closed and he is redirected back to subjects list menu
 * If user doesn't select any course from unregistration window, "Unregister from selected course" button is not active
 
 ## Use Case 4
@@ -81,5 +82,6 @@ User (Student)
 2. User is registered to selected courses
 #### Alternative scenarios
 * If User doesn't have any courses in draft timetable he is notified about it after he clicks the "Register to courses" button
-* If User is late to register for course ("piirarv on täis"), he is notified about it and asked whether he wants to be in queue for current subject.
+* If a course has too many students and the User clicks "Register to courses" butten, then he is notified about it and asked whether he wants to be in queue for current subject, if that is available.
+* If the registration deadline has passed and the User clicks "Register to courses" butten, then he is notified about it.
 
