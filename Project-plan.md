@@ -33,4 +33,4 @@ We mainly use Slack to communicate with team members and the client. With analyt
 *  The task is considered done when the assignee has implemented the desired functionality. As it is going to be MVP, there will be no explicit double checking of tasks by other team members. There will be constant testing by all team members throughout the development though
 
 #### Scope
-You can find the tasks for iteration 2 in the [issues section](https://github.com/henryteigar/course-scheduler/issues)
+You can find the tasks for iteration 2 in the [issues section](https://github.com/henryteigar/course-scheduler/milestone/2)
