@@ -2,7 +2,7 @@ As our project is part of a much bigger project (ÕIS 2), which is also in very 
 
 As of now, we have only one user role: "Student". There is a possibility that additional roles will be added in the future. 
 
-1. Student should be able to log into our system with their current UT (ÕIS 1) credentials [UC-1 ](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-1)
+1. Student should be able to log into our system with their current UT (ÕIS 1) credentials [(UC-1) ](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-1)
 2. Student should be able to search courses from UT database  
    + Search result should contain the following information about every course:
       * Course formal code
