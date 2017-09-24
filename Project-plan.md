@@ -5,7 +5,7 @@ There are still some preferences among our team members:
 
 ### Our team    
   
-**Henry Teigar** - Full stack developer, designer  
+**Henry Teigar** - Project coordinator, full stack developer, designer  
 **Miron Storožev** - Full stack developer, designer  
 **Karl Veskus** - Full stack developer   
 **Janar Saks** - Back end developer  
@@ -23,4 +23,11 @@ We mainly use Slack to communicate with team members and the client. With analyt
 * Via the weekly meetups
 
 #### How you are internally going to build the accepted solution (who assigns the tasks, who is going to implement it, will the tests be written, will code be reviewed, who is going to verify, who is doing the validation, etc)
-*  
+*  The tasks are assigned by project coordinator or during team meetups
+*  The tasks are implemented by the assignee of the task
+*  Both unit tests and automated UI tests will be written
+*  There will be no explicit code reviews, but all team members are responsible for code quality
+*  We are constantly keeping the client up to date. Especially during the weekly meetings
+*  Verification will be done by all team members constantly
+*  Validation will be done by client
+*  The task is considered done when the assignee has implemented the desired functionality. As it is going to be MVP, there will be no explicit double checking of tasks by other team members. There will be constant testing by all team members throughout the development though
