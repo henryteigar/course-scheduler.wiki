@@ -34,3 +34,4 @@ We mainly use Slack to communicate with team members and the client. With analyt
 
 #### Scope
 You can find the tasks for iteration 2 in the [issues section](https://github.com/henryteigar/course-scheduler/milestone/2)
+and from [project view](https://github.com/henryteigar/course-scheduler/projects/2)
