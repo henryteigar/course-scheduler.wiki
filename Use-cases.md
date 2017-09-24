@@ -6,11 +6,12 @@ Student should be able to log into our system with their current UT (ÕIS 1) cre
 #### Primary actor
 User (Student)
 #### Main scenario
-1. User inserts his ÕIS 1 Username and Password in given fields
+1. User inserts his UT Username and Password in given fields
 2. User clicks on log in button
 3. User is logged in
 #### Alternative scenarios
-* If Username and Password don't match, the system lets him know that either Username or Password was incorrect.
+* If inserted Username or Password is incorrect, then the system will notify that the Username or Password is incorrect.
+* If the Username or Password field is left empty, then the system will notify that the Username or Password field is empty.
 
 ## Use Case 2
 #### Description
