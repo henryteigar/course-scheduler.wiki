@@ -13,3 +13,7 @@ There are still some preferences among our team members:
 ### Communication means  
 
 We mainly use Slack to communicate with team members and the client. With analytics we communicate via Skype. Also there will be regular face to face meetups every week with the client.
+
+### Work process
+
+#### How and using what materials the customer is going to understand what you are going to build
