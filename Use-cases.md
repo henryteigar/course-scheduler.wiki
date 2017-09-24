@@ -33,7 +33,7 @@ User (Student)
 3. User is registered to subject.
 
 ### Alternative scenarios
-1. User can also add subject to draft timetable by clicking "add course to draft table" button. (Use Case 6)
+1. User can also add subject to draft timetable by clicking "add course to draft table" button. [Use Case 4](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-4)
 
 ## Use Case 3
 ### Description
