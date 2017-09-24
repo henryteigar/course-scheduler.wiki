@@ -17,3 +17,10 @@ We mainly use Slack to communicate with team members and the client. With analyt
 ### Work process
 
 #### How and using what materials the customer is going to understand what you are going to build
+* As there will be regular meetups with the client, we can constantly keep them up to date with our latest process and thoughts  
+
+#### How do you determine that the customer is accepting your solution proposal
+* Via the weekly meetups
+
+#### How you are internally going to build the accepted solution (who assigns the tasks, who is going to implement it, will the tests be written, will code be reviewed, who is going to verify, who is doing the validation, etc)
+*  
