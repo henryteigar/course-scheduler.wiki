@@ -1,5 +1,5 @@
 ## Use Case 1
-### Description
+#### Description
 Student should be able to log into our system with their current UT (ÕIS 1) credentials.
 
 ### Preconditions
