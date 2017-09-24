@@ -2,51 +2,51 @@
 #### Description
 Student should be able to log into our system with their current UT (ÕIS 1) credentials.
 
-### Preconditions
+#### Preconditions
 User is on log in page
 
-### Primary actor
+#### Primary actor
 User (Student)
 
-### Main scenario
+#### Main scenario
 1. User inserts his ÕIS 1 Username and Password in given fields
 2. User clicks on log in button
 3. User is logged in
 
-### Alternative scenarios
+#### Alternative scenarios
 1. If Username and Password don't match, the system lets him know that either Username or Password was incorrect.
 
 ## Use Case 2
-### Description
+#### Description
 Student should be able to register to courses open for registration
 
-### Preconditions
+#### Preconditions
 User is logged in ÕIS 2 and on registration page with available subjects.
 Subject is available for registration
 
-### Primary actor
+#### Primary actor
 User (Student)
 
-### Main scenario
+#### Main scenario
 1. User selects subject that he wants to register from subject list by clicking on corresponding checkbox.
 2. User clicks on "register to selected courses" button
 3. User is registered to subject.
 
-### Alternative scenarios
+#### Alternative scenarios
 1. User can also add subject to draft timetable by clicking "add course to draft table" button. ([UC-4](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-4))
 
 ## Use Case 3
-### Description
+#### Description
 Student should be able to unregister from courses
 
-### Preconditions
-User has courses registration window opened.
-User is registered for course he wants to unregister
+#### Preconditions
+1. User has courses registration window opened.
+2. User is registered for course he wants to unregister
 
-### Primary actor
+#### Primary actor
 User (Student)
 
-### Main scenario
+#### Main scenario
 1. User clicks on "manage registered courses" button
 2. Additional window is opened
 3. User clicks on "remove subjects" button
@@ -57,41 +57,41 @@ User (Student)
 8. User clicks on "yes" button
 9. User is removed from registered course.
 
-### Alternative scenarios
+#### Alternative scenarios
 1. If user clicks "no" or "cancel" in confirmation window, confirmation window is closed and he is redirected back to subjects list menu
 2. If user doesn't select any course from unregistration window, "Unregister from selected course" button is not active
 
 ## Use Case 4
-### Description
+#### Description
 Student should be able to add courses to the draft timetable
-### Preconditions
-User is logged in ÕIS 2 and on registration page with available subjects.
-Subject is available for registration
-### Primary actor
+#### Preconditions
+1. User is logged in ÕIS 2 and on registration page with available subjects.
+2. Subject is available for registration
+#### Primary actor
 User (Student)
-### Main scenario
+#### Main scenario
 1. User selects subject that he wants to register from subject list by clicking on corresponding checkbox.
 2. User clicks on "add course to draft table" button
 3. Selected course is added to drafttable.
 
-### Alternative scenarios
+#### Alternative scenarios
 no alternative scenarios
 
 ## Use Case 5
-### Description
+#### Description
 Student should be able to register to all courses in draft timetable at the same time.
 
-### Preconditions
+#### Preconditions
 1. User is on registration page
 2. User has selected subjects he wants to register for
 3. User has selected subjects in draft timetable
 
-### Primary actor
+#### Primary actor
 User (Student)
-### Main scenario
+#### Main scenario
 1. User clicks on "Register to courses" button
 2. User is registered to selected courses
-### Alternative scenarios
+#### Alternative scenarios
 1. If User doesn't have any courses in draft timetable he is notified about it after he clicks the "Register to courses" button
 2. If User is late to register for course ("piirarv on täis"), he is notified about it and asked whether he wants to be in queue for current subject.
 
