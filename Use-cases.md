@@ -18,21 +18,6 @@ User (Student)
 
 ## Use Case 2
 ### Description
-Student should be able to search courses from UT database
-
-### Preconditions
-User is logged in ÕIS 2 and on registration page
-
-### Primary actor
-User (Student)
-
-### Main scenario
-
-
-### Alternative scenarios
-
-## Use Case 3
-### Description
 Student should be able to register to courses open for registration
 
 ### Preconditions
@@ -48,9 +33,9 @@ User (Student)
 3. User is registered to subject.
 
 ### Alternative scenarios
-1. User can also add subject to draft timetable by clicking "add course to draft table" button.
+1. User can also add subject to draft timetable by clicking "add course to draft table" button. (Use Case 6)
 
-## Use Case 4
+## Use Case 3
 ### Description
 Student should be able to unregister from courses
 
@@ -75,4 +60,38 @@ User (Student)
 ### Alternative scenarios
 1. If user clicks "no" or "cancel" in confirmation window, confirmation window is closed and he is redirected back to subjects list menu
 2. If user doesn't select any course from unregistration window, "Unregister from selected course" button is not active
+
+## Use Case 4
+### Description
+Student should be able to add courses to the draft timetable
+### Preconditions
+User is logged in ÕIS 2 and on registration page with available subjects.
+Subject is available for registration
+### Primary actor
+User (Student)
+### Main scenario
+1. User selects subject that he wants to register from subject list by clicking on corresponding checkbox.
+2. User clicks on "add course to draft table" button
+3. Selected course is added to drafttable.
+
+### Alternative scenarios
+no alternative scenarios
+
+## Use Case 5
+### Description
+Student should be able to register to all courses in draft timetable at the same time.
+
+### Preconditions
+1. User is on registration page
+2. User has selected subjects he wants to register for
+3. User has selected subjects in draft timetable
+
+### Primary actor
+User (Student)
+### Main scenario
+1. User clicks on "Register to courses" button
+2. User is registered to selected courses
+### Alternative scenarios
+1. If User doesn't have any courses in draft timetable he is notified about it after he clicks the "Register to courses" button
+2. If User is late to register for course ("piirarv on täis"), he is notified about it and asked whether he wants to be in queue for current subject.
 
