@@ -1,5 +1,5 @@
 ## Our git workflow.
-  * asas
+
 ### Branches
 * There will be one master branch that is always in sync with production server (LIVE server)  
 * All other branches will be feature branches where the actual development happens.  
