@@ -13,6 +13,6 @@
 + When finished you first have to merge the master branch into your feature branch.  
   * Execute `git pull` to pull the latest version of all the branches. This is very important!  
   * Being in the feature branch, execute `git rebase master`. It a little bit different approach from just  
- merging the master branch into the new branch. Git rebase lets you to merge each master branch commit one by one. This helps to solve the conflicts more easily. If a conflict appears, go to the conflicted file. Resolve the conflict and then execute `git rebase --continue`. This will continue the merge.  
+ merging the master branch into the new branch. Git rebase lets you to merge each master branch commit one by one. This helps to solve the conflicts more easily. If a conflict appears, go to the conflicted file. Resolve the conflict. Then execute `git add _filename_` and then execute `git rebase --continue`. This will continue the merge.  
 + After that execute `git push` to push the rebased feature branch to github.  
 + Last step is to create a pull request from github. In this project we will complete the pull requests ourselves.  
