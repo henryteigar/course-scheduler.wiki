@@ -1,4 +1,4 @@
-**Course Scheduler** for students in University of Tartu.
+**Course Scheduler** for students at University of Tartu.
 
 ## Contents
 
