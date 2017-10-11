@@ -85,3 +85,15 @@ User (Student)
 * If a course has too many students and the User clicks "Register to courses" butten, then he is notified about it and asked whether he wants to be in queue for current subject, if that is available.
 * If the registration deadline has passed and the User clicks "Register to courses" butten, then he is notified about it.
 
+## Use Case 6
+#### Description
+Student should be able to see, how many EAP-s he has selected and recommendation of number of EAP-s he can select.
+#### Preconditions
+* User is logged in ÕIS 2 and on registration page.
+#### Primary actor
+User (Student)
+#### Main scenario
+1. There are 3 columns on top of the screen where student can see how many EAP-s he has selected as compulsory, elective and optional courses. Recommended number of EAP-s is also shown. ([See prototype](https://github.com/henryteigar/course-scheduler/wiki/Initial-design-and-layout))
+
+#### Alternative scenarios
+no alternative scenarios
