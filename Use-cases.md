@@ -97,3 +97,170 @@ User (Student)
 
 #### Alternative scenarios
 no alternative scenarios
+
+
+
+## Use Case 7
+#### Description
+Student should be able to search courses from UT database
+#### Preconditions
+* User is logged in ÕIS 2 and on registration page.
+#### Primary actor
+User (Student)
+#### Main scenario
+1. Student clicks on search bar
+2. Student types name of Subject he wants to register
+3. Search results are shown. Search results contain:
+•	Course formal code
+•	Name of the course
+•	Subject EAP count
+•	Lecturer
+•	Lecture and practice times
+
+#### Alternative scenarios
+* If there is no such course, software tells: “No courses found”
+* If student makes typo, software wont find course.
+
+
+## Use Case 8
+#### Description
+Student should be able to search courses from UT database
+#### Preconditions
+* User is logged in ÕIS 2 and on registration page.
+#### Primary actor
+User (Student)
+#### Main scenario
+1. Student clicks on search bar
+2. Student types name of Subject he wants to register
+3. Search results are shown
+
+#### Alternative scenarios
+* If there is no such course, software tells: “No courses found”
+* If student makes typo, software wont find course.
+
+## Use Case 9
+#### Description
+Student should be able to use advanced search
+#### Preconditions
+* User is logged in ÕIS 2 and on registration page.
+#### Primary actor
+User (Student)
+#### Main scenario
+1. Student clicks on advanced search
+2. Advanced search window opens
+
+#### Alternative scenarios
+no alternative scenarios
+
+
+## Use Case 10
+#### Description
+Student should have additional search
+#### Preconditions
+* User is logged in ÕIS 2 and on registration page.
+#### Primary actor
+User (Student)
+#### Main scenario
+1. Student has 4 possible options (can click on 4 buttons)
+•	Student clicks regular search (is clicked by default)
+•	Student clicks personal search (personal search contains subjects, that student has chosen in his curricula)
+•	Student clicks on compulsory search (compulsory search contains only subjects that are compulsory for student)
+•	Student clicks on elective search (elective search contains only elective subjects)
+2. Student types name of Subject he wants to register
+3. Search results are shown
+#### Alternative scenarios
+* If there is no such course, software tells: “No courses found”
+* If student makes typo, software wont find course.
+
+
+
+## Use Case 11
+#### Description
+student should be able to see more information about the course
+#### Preconditions
+* Student has typed in course name into search tab
+* There are some results shown in window
+#### Primary actor
+User (Student)
+#### Main scenario
+1. Student hovers over some course in search menu
+2. Additional information about course is shown (Name of main lecturer, his/her email, time schedule etc)
+#### Alternative scenarios
+no alternative scenarios
+
+## Use Case 12
+#### Description
+student should be able to see more information about the course
+#### Preconditions
+* Student has typed in course name into search tab
+* There are some results shown in window
+#### Primary actor
+User (Student)
+#### Main scenario
+1. Student hovers over some course in search menu
+2. Additional information about course is shown (Name of main lecturer, his/her email, time schedule etc)
+#### Alternative scenarios
+no alternative scenarios
+
+## Use Case 13
+#### Description
+Student should be able to see courses that he has in the draft timetable
+#### Preconditions
+* Student is logged in
+#### Primary actor
+User (Student)
+#### Main scenario
+1. Student scrolls down to see draft table courses list, where he can see name of course, subject EAP count, number of students registered to course  and his preferences about group or teacher (by default there are no preferences). He can also see, how many EAP-s total he has selected for current semester.
+#### Alternative scenarios
+If no subjects are selected, container shows no courses and number of EAP-s is 0
+
+
+## Use Case 14
+#### Description
+student should be able to select what group he wants to attend or which teacher practices he wishes to attend
+#### Preconditions
+* Student has added courses to draft table
+#### Primary actor
+User (Student)
+#### Main scenario
+1. Student clicks on Lock symbol 
+2. Additional window is opened 
+3. Student clicks on drop down list with all possibilities
+4. Student selects what group he wants to attend.
+5. Student presses OK
+6. Group has been changed
+#### Alternative scenarios
+If no groups are available or group is predefined by lecturer, lock button is inactive.
+
+## Use Case 15
+#### Description
+student should be able to select which teacher practices he wishes to attend
+#### Preconditions
+* Student has added courses to draft table
+#### Primary actor
+User (Student)
+#### Main scenario
+1. Student clicks on corresponding Lock symbol 
+2. Additional window is opened 
+3. Student clicks on drop down list with all teachers
+4. Student selects what group he wants to attend.
+5. Student presses OK
+6. Group has been changed
+#### Alternative scenarios
+If teacher is predefined or only one teacher is available, lock button is inactive.
+
+
+## Use Case 16
+#### Description
+student should be able to remove subjects from draft timetable
+#### Preconditions
+* Student has added courses to draft table
+#### Primary actor
+User (Student)
+#### Main scenario
+1. Student marks course he wants to remove by clicking on corresponding checkbox (Student can select more than one subject)
+2. Student clicks on “Remove from timetable” button
+#### Alternative scenarios
+If no courses are selected, button “Remove from timetable”  is inactive
+
+
