@@ -24,9 +24,20 @@ As of now, we have only one user role: "Student". There is a possibility that ad
       * How many of EAP-s should be covered with compulsory courses
       * How many of EAP-s should be covered with elective courses
       * How many of EAP-s should be covered with optional courses
+13. Student should be able to see courses that he has in the draft timetable in a separate container. In container there should be following information about the subject:
+      * Name of the course
+      * Subject EAP count
+      * Number of students registered to the course
+      * Students preference of the group he wants to attend
+      * Students preference of teacher
 
-
-
+14. In container with with selected subjects in draft timetable student should be able to select what group he wants to attend or what teacher practices he wishes to attend.
+15. Student should be able to see courses that he has registered to in different container. In container there should be following information about the subject:
+      * Name of the course
+      * Subject EAP count
+      * Group he registered to
+      * Name of main lecturer
+      * Course cancellation deadline
 
 
 
