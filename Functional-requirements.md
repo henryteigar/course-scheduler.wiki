@@ -47,3 +47,7 @@ As of now, we have only one user role: "Student". There is a possibility that ad
 21. In virtual draft timetable student should be able to see the difference between lectures and practices
 22. In virtual draft timetable student should be notified to, if subjects overlap
 23. Student should be able to register to all subjects in timetable.
+24. Student should be able to use advanced search
+25. Student should be able to search only compulsory subjects
+26. Student should be able to search only elective courses
+27. Student should be able to search courses based on his personal curriculum (In ÕIS 2.0 there should be new feature called personal curriculum, where student plans out all his studying years).
