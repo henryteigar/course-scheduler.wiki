@@ -19,4 +19,15 @@ As of now, we have only one user role: "Student". There is a possibility that ad
 7. If course has a predefined timetable, student should easily register for courses intended to be taken this semester.  
 8. Student should be able to see registered courses or courses on draft timetable in a visual representation.
 9. Student should be able to register to all courses in draft timetable at the same time. ([UC-5](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-5))
+10. Student should be able to see, how many EAP-s has he taken
+11. Student should be able to see recommended amount of EAP-s to take.
+12. Student should be able to see following information about taken and recommended amount of EAP-s:
+  * How many of EAP-s should be covered with compulsory courses
+  * How many of EAP-s should be covered with elective courses
+  * How many of EAP-s should be covered with optional courses
+
+
+
+
+
 
