@@ -76,7 +76,7 @@ As of now, we have only one user role: "Student". There is a possibility that ad
 
 
 22. Student should be able to see registered courses or courses on draft timetable in a visual representation.
-23. In virtual draft timetable student should be able to change subjects time by dragging subject to available slot. Available slot should be shown by software.
-24. In virtual draft timetable student should be able to see the difference between lectures and practices
-25. In virtual draft timetable student should be notified to, if subjects overlap
-26. Student should be able to register to all subjects in timetable.
+23. In visual draft timetable student should be able to change subjects time by dragging subject to available slot. Available slot should be shown by software.
+24. In visual draft timetable student should be able to see the difference between lectures and practices
+25. In visual draft timetable student should be notified to, if subjects overlap
+26. Student should be able to register to all subjects in visual timetable.
