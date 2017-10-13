@@ -111,12 +111,12 @@ User (Student)
 1. Student clicks on search bar
 2. Student types name of Subject he wants to register
 3. Search results are shown. Search results contain:
-* Course formal code
-* Name of the course
-* Subject EAP count
-* Lecturer
-* Lecture and practice times
-* Info about maximum number of students and current registered number of students.  
+      * Name of the course
+      * Subject EAP count
+      * Lecturer
+      * Lecture and practice times
+      * Info about maximum number of students and current registered number of students.
+      * Course cancellation deadline
 
 
 #### Alternative scenarios
