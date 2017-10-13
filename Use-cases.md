@@ -111,11 +111,11 @@ User (Student)
 1. Student clicks on search bar
 2. Student types name of Subject he wants to register
 3. Search results are shown. Search results contain:
-•	Course formal code
-•	Name of the course
-•	Subject EAP count
-•	Lecturer
-•	Lecture and practice times
+ • Course formal code
+ • Name of the course
+ • Subject EAP count
+ • Lecturer
+ • Lecture and practice times
 
 #### Alternative scenarios
 * If there is no such course, software tells: “No courses found”
