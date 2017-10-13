@@ -74,8 +74,9 @@ As of now, we have only one user role: "Student". There is a possibility that ad
 --VIRTUAL TIMETABLE
 
 
-22. Student should be able to see registered courses or courses on draft timetable in a visual representation of timetable.
-23. In visual draft timetable student should be able to change subjects time by dragging subject to available slots. Available slot should be shown by software.
-24. In visual draft timetable student should be able to see the difference between lectures and practices
-25. In visual draft timetable student should be notified if subjects overlap
-26. Student should be able to register to all subjects at the same time in visual timetable.
+22. Student should be able to see registered courses or courses on draft timetable in a visual representation of timetable. ([UC-17](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-17))
+
+23. In visual draft timetable student should be able to change subjects time by dragging subject to available slots. Available slot should be shown by software. ([UC-18](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-18))
+24. In visual draft timetable student should be able to see the difference between lectures and practices. ([UC-17](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-17))
+25. In visual draft timetable student should be notified if subjects overlap. ([UC-17](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-17))
+26. Student should be able to register to all subjects at the same time in visual timetable. ([UC-19](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-19))
