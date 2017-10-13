@@ -68,14 +68,14 @@ As of now, we have only one user role: "Student". There is a possibility that ad
       * Course cancellation deadline
 
 20. In registered subjects container student should be able to unregister from courses ([UC-3](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-3))
-21. In registered subjects container student should be able to see, how many EAP-s he has taken
+21. In registered subjects container student should be able to see, how many EAP-s he has taken ([UC-16](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-16))
 
 
 --VIRTUAL TIMETABLE
 
 
-22. Student should be able to see registered courses or courses on draft timetable in a visual representation.
-23. In visual draft timetable student should be able to change subjects time by dragging subject to available slot. Available slot should be shown by software.
+22. Student should be able to see registered courses or courses on draft timetable in a visual representation of timetable.
+23. In visual draft timetable student should be able to change subjects time by dragging subject to available slots. Available slot should be shown by software.
 24. In visual draft timetable student should be able to see the difference between lectures and practices
-25. In visual draft timetable student should be notified to, if subjects overlap
-26. Student should be able to register to all subjects in visual timetable.
+25. In visual draft timetable student should be notified if subjects overlap
+26. Student should be able to register to all subjects at the same time in visual timetable.
