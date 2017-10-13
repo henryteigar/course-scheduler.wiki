@@ -111,11 +111,11 @@ User (Student)
 1. Student clicks on search bar
 2. Student types name of Subject he wants to register
 3. Search results are shown. Search results contain:
- • Course formal code
- • Name of the course
- • Subject EAP count
- • Lecturer
- • Lecture and practice times
+* Course formal code
+* Name of the course
+* Subject EAP count
+* Lecturer
+* Lecture and practice times
 
 #### Alternative scenarios
 * If there is no such course, software tells: “No courses found”
@@ -162,10 +162,10 @@ Student should have additional search
 User (Student)
 #### Main scenario
 1. Student has 4 possible options (can click on 4 buttons)
-•	Student clicks regular search (is clicked by default)
-•	Student clicks personal search (personal search contains subjects, that student has chosen in his curricula)
-•	Student clicks on compulsory search (compulsory search contains only subjects that are compulsory for student)
-•	Student clicks on elective search (elective search contains only elective subjects)
+* Student clicks regular search (is clicked by default)
+* Student clicks personal search (personal search contains subjects, that student has chosen in his curricula)
+* Student clicks on compulsory search (compulsory search contains only subjects that are compulsory for student)
+* Student clicks on elective search (elective search contains only elective subjects)
 2. Student types name of Subject he wants to register
 3. Search results are shown
 #### Alternative scenarios
