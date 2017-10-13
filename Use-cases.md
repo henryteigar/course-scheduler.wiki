@@ -123,24 +123,7 @@ User (Student)
 * If there is no such course, software tells: “No courses found”
 * If student makes typo, software wont find course.
 
-
 ## Use Case 8
-#### Description
-Student should be able to search courses from UT database
-#### Preconditions
-* User is logged in ÕIS 2 and on registration page.
-#### Primary actor
-User (Student)
-#### Main scenario
-1. Student clicks on search bar
-2. Student types name of Subject he wants to register
-3. Search results are shown
-
-#### Alternative scenarios
-* If there is no such course, software tells: “No courses found”
-* If student makes typo, software wont find course.
-
-## Use Case 9
 #### Description
 Student should be able to use advanced search
 #### Preconditions
@@ -155,7 +138,7 @@ User (Student)
 no alternative scenarios
 
 
-## Use Case 10
+## Use Case 9
 #### Description
 Student should have additional search
 #### Preconditions
@@ -176,6 +159,20 @@ User (Student)
 
 
 
+## Use Case 10
+#### Description
+student should be able to see more information about the course
+#### Preconditions
+* Student has typed in course name into search tab
+* There are some results shown in window
+#### Primary actor
+User (Student)
+#### Main scenario
+1. Student hovers over some course in search menu
+2. Additional information about course is shown (Name of main lecturer, his/her email, time schedule etc)
+#### Alternative scenarios
+no alternative scenarios
+
 ## Use Case 11
 #### Description
 student should be able to see more information about the course
@@ -192,20 +189,6 @@ no alternative scenarios
 
 ## Use Case 12
 #### Description
-student should be able to see more information about the course
-#### Preconditions
-* Student has typed in course name into search tab
-* There are some results shown in window
-#### Primary actor
-User (Student)
-#### Main scenario
-1. Student hovers over some course in search menu
-2. Additional information about course is shown (Name of main lecturer, his/her email, time schedule etc)
-#### Alternative scenarios
-no alternative scenarios
-
-## Use Case 13
-#### Description
 Student should be able to see courses that he has in the draft timetable
 #### Preconditions
 * Student is logged in
@@ -217,7 +200,7 @@ User (Student)
 If no subjects are selected, container shows no courses and number of EAP-s is 0
 
 
-## Use Case 14
+## Use Case 13
 #### Description
 student should be able to select what group he wants to attend or which teacher practices he wishes to attend
 #### Preconditions
@@ -234,7 +217,7 @@ User (Student)
 #### Alternative scenarios
 If no groups are available or group is predefined by lecturer, lock button is inactive.
 
-## Use Case 15
+## Use Case 14
 #### Description
 student should be able to select which teacher practices he wishes to attend
 #### Preconditions
@@ -252,7 +235,7 @@ User (Student)
 If teacher is predefined or only one teacher is available, lock button is inactive.
 
 
-## Use Case 16
+## Use Case 15
 #### Description
 student should be able to remove subjects from draft timetable
 #### Preconditions
@@ -265,7 +248,7 @@ User (Student)
 #### Alternative scenarios
 If no courses are selected, button “Remove from timetable”  is inactive
 
-## Use Case 17
+## Use Case 16
 #### Description
 Student should be able to see courses that he has registered to
 #### Preconditions
