@@ -161,7 +161,7 @@ User (Student)
 
 ## Use Case 10
 #### Description
-student should be able to see more information about the course
+student should be able to see more information about the course by hovering over course
 #### Preconditions
 * Student has typed in course name into search tab
 * There are some results shown in window
