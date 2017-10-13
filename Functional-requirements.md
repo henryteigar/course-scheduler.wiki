@@ -19,7 +19,7 @@ As of now, we have only one user role: "Student". There is a possibility that ad
 4. Student should be able to search only compulsory subjects ([UC-9](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-9))
 5. Student should be able to search only elective courses ([UC-9](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-9))
 6. Student should be able to search courses based on his personal curriculum (In ÕIS 2.0 there should be new feature called personal curriculum, where student plans out all his studying years). ([UC-9](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-9))
-7. In search results student should be able to see more information about the course (main lecturer, email, timetable etc.) by hovering over the course
+7. In search results student should be able to see more information about the course (main lecturer, email, timetable etc.) by hovering over the course ([UC-10](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-10))
 
 
 -- SEARCH WINDOW BUTTONS
@@ -27,7 +27,7 @@ As of now, we have only one user role: "Student". There is a possibility that ad
 
 8. Student should be able to register to courses open for registration. ([UC-2](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-2))
 5. Student should be able to change the course group after registration and before unregistration deadline.
-9. Student should be able to add courses to the draft timetable* ([UC-4](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-4))
+9. Student should be able to add courses to the draft timetable ([UC-4](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-4))
 10. Student should be able to register to all courses in draft timetable at the same time. ([UC-5](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-5))
 
 
@@ -45,22 +45,22 @@ As of now, we have only one user role: "Student". There is a possibility that ad
 --DRAFTTABLE CONTAINER
 
 
-14. Student should be able to see courses that he has in the draft timetable in a separate container. In container there should be following information about the subject:
+14. Student should be able to see courses that he has in the draft timetable in a separate container. In container there should be following information about the subject: ([UC-12](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-12))
       * Name of the course
       * Subject EAP count
       * Number of students registered to the course
       * Students preference of the group he wants to attend
       * Students preference of teacher
-15. In container with selected subjects in draft timetable student should be able to select what group he wants to attend 
-16. In container with selected subjects in draft timetable student should be able to select which teacher practices he wishes to attend.
-17. In container with selected subjects in draft timetable student should be able to remove subjects from draft timetable
-18. In container with selected subjects in draft timetable student should be able to see how many EAP-s he has selected.
+15. In container with selected subjects in draft timetable student should be able to select what group he wants to attend ([UC-13](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-13))
+16. In container with selected subjects in draft timetable student should be able to select which teacher practices he wishes to attend. ([UC-14](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-14))
+17. In container with selected subjects in draft timetable student should be able to remove subjects from draft timetable ([UC-15](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-15))
+18. In container with selected subjects in draft timetable student should be able to see how many EAP-s he has selected. ([UC-12](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-12))
 
 
 --REGISTERED COURSES
 
 
-19. Student should be able to see courses that he has registered to in different container. In container there should be following information about the subject:
+19. Student should be able to see courses that he has registered to in different container. In container there should be following information about the subject: ([UC-16](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-16))
       * Name of the course
       * Subject EAP count
       * Group he registered to
