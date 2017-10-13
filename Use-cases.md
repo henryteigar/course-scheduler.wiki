@@ -272,7 +272,8 @@ User (Student)
 1. Student scrolls down to proper place
 2. Visual timetable shows following information:
     * Name of subjects
-    * Time of lectures and practices (Lectures and practices are made in different color for better User interface)
+    * Group you are registered to
+    * Time and place of lectures and practices (Lectures and practices are made in different color for better User interface)
     * Whether student has already registered for subject (If student hasn't yet registered to the subject, it is marked as draft meaning student has selected this subject to his draft timetables) 
     * If subjects time overlaps, software notifies student by coloring subjects boxes into red color and adds additional exclamation mark.
 #### Alternative scenarios
