@@ -294,7 +294,7 @@ User (Student)
 #### Alternative scenarios
 If subject has only one available time (the one that student has at the moment), software doesn't show any available slots and time cannot be changed.
 
-## Use Case 18
+## Use Case 19
 #### Description
 Student should be able to register to all subjects at the same time in visual timetable.
 #### Preconditions
