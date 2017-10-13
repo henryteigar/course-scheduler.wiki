@@ -202,7 +202,7 @@ If no subjects are selected, container shows no courses and number of EAP-s is 0
 
 ## Use Case 13
 #### Description
-student should be able to select what group he wants to attend or which teacher practices he wishes to attend
+student should be able to select what group he wants to attend
 #### Preconditions
 * Student has added courses to draft table
 #### Primary actor
