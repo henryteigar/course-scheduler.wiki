@@ -261,5 +261,48 @@ User (Student)
 #### Alternative scenarios
 If student isn’t registered to any courses, no courses are shown and total EAP is 0.
 
+## Use Case 17
+#### Description
+Student should be able to see registered courses or courses on draft timetable in a visual representation of timetable.
+#### Preconditions
+* Student is logged in
+#### Primary actor
+User (Student)
+#### Main scenario
+1. Student scrolls down to proper place
+2. Visual timetable shows following information:
+    * Name of subjects
+    * Time of lectures and practices (Lectures and practices are made in different color for better User interface)
+    * Whether student has already registered for subject (If student hasn't yet registered to the subject, it is marked as draft meaning student has selected this subject to his draft timetables) 
+    * If subjects time overlaps, software notifies student by coloring subjects boxes into red color and adds additional exclamation mark.
+#### Alternative scenarios
+If student isn’t registered to any courses and doesn't have any courses in draft timetable, no courses are shown in timetable.
 
+## Use Case 18
+#### Description
+In visual draft timetable student should be able to change subjects time by dragging subject to available slots. Available slot should be shown by software.
+#### Preconditions
+* Student is logged in
+* Student has some subjects added to draft timetable
+#### Primary actor
+User (Student)
+#### Main scenario
+1. Student clicks and holds on subject (represented as box in visual timetable) he wants to change time of.
+2. Software shows available slots where student can put his subject
+3. Student drags subject into available slot.
+4. Subjects time is changed
+#### Alternative scenarios
+If subject has only one available time (the one that student has at the moment), software doesn't show any available slots and time cannot be changed.
 
+## Use Case 18
+#### Description
+Student should be able to register to all subjects at the same time in visual timetable.
+#### Preconditions
+* Student has some subjects added to draft timetable
+#### Primary actor
+User (Student)
+#### Main scenario
+1. Student clicks on "Register to subjects in draft timetable" button.
+2. Student is registered to selected subjects
+#### Alternative scenarios
+No alternative scenarios.
