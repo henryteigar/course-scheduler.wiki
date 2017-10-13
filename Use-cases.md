@@ -116,6 +116,8 @@ User (Student)
 * Subject EAP count
 * Lecturer
 * Lecture and practice times
+* Info about maximum number of students and current registered number of students.  
+
 
 #### Alternative scenarios
 * If there is no such course, software tells: “No courses found”
