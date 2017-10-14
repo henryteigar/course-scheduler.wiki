@@ -102,9 +102,9 @@ no alternative scenarios
 
 ## Use Case 7
 #### Description
-Student should be able to search courses from UT database
+Student should be able to search courses
 #### Preconditions
-* User is logged in ÕIS 2 and on registration page.
+* User is logged in.
 #### Primary actor
 User (Student)
 #### Main scenario
