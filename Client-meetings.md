@@ -20,3 +20,9 @@
 * Duration: ~30min
 * Attendees: Client, Henry, Karl
 * We showed our design ideas to project manager as well and then discussed about overall ÕIS design.
+
+
+### 12.10
+* Duration: ~60min
+* Attendees: Client, Henry, Janar
+* Technical discussion about ÕIS 1 and 2 database structure and permissions.
