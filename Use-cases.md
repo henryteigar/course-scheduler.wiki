@@ -12,7 +12,9 @@ User (Student)
 #### Alternative scenarios
 * If inserted Username or Password is incorrect, then the system will notify that the Username or Password is incorrect.
 * If the Username or Password field is left empty, then the system will notify that the Username or Password field is empty.
-[tasks](../issues/12)
+
+tasks: [#12](../issues/12)
+
 ## Use Case 2
 #### Description
 Student should be able to register to courses open for registration
@@ -28,6 +30,7 @@ User (Student)
 #### Alternative scenarios
 * User can also add subject to draft timetable by clicking "add course to draft table" button. ([UC-4](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-4)) ([See add course to draft table button](https://github.com/henryteigar/course-scheduler/wiki/Add-subjects-to-draft-button))
 
+tasks: [#25](../issues/25)
 
 ## Use Case 3
 #### Description
@@ -48,6 +51,8 @@ User (Student)
 #### Alternative scenarios
 * If user clicks "no" in confirmation window, confirmation window is closed and he is redirected back to subjects list menu
 
+tasks: [#25](../issues/25)
+
 ## Use Case 4
 #### Description
 Student should be able to add courses to the draft timetable
@@ -63,6 +68,8 @@ User (Student)
 
 #### Alternative scenarios
 If user doesn't select any subjects, "add course to draft table" is inactive
+
+tasks: [#22](../issues/22)
 
 ## Use Case 5
 #### Description
@@ -80,6 +87,8 @@ User (Student)
 * If a course has too many students and the User clicks "Register to courses" button, then he is notified about it and asked whether he wants to be in queue for current subject, if that is available.
 * If the registration deadline has passed and the User clicks "Register to courses" button, then he is notified about it.
 
+[tasks](../issues/25)
+
 ## Use Case 6
 #### Description
 Student should be able to see, how many EAP-s he has selected and recommendation of number of EAP-s he can select.
@@ -89,6 +98,8 @@ Student should be able to see, how many EAP-s he has selected and recommendation
 User (Student)
 #### Main scenario
 1. There are 3 columns on top of the screen where student can see how many EAP-s he has selected as compulsory, elective and optional courses. Recommended number of EAP-s is also shown. ([See EAP data window](https://github.com/henryteigar/course-scheduler/wiki/EAP-data-window))
+
+[tasks](../issues/2)
 
 #### Alternative scenarios
 no alternative scenarios
@@ -114,6 +125,8 @@ User (Student)
 * If there is no such course, software tells: “No courses found”
 * If student makes typo, software wont find course.
 
+tasks: [task #10](../issues/10), [task #19](../issues/19)
+
 ## Use Case 8
 #### Description
 Student should be able to use advanced search
@@ -128,6 +141,7 @@ User (Student)
 #### Alternative scenarios
 no alternative scenarios
 
+tasks: [task #2](../issues/2)
 
 ## Use Case 9
 #### Description
@@ -162,6 +176,8 @@ User (Student)
 #### Alternative scenarios
 no alternative scenarios
 
+tasks: [task #19](../issues/19)
+
 ## Use Case 11
 #### Description
 Student should be able to see courses that he has in the draft timetable
@@ -173,6 +189,8 @@ User (Student)
 1. Student scrolls down to see draft table courses list, where he can see name of course, subject EAP count, number of students registered to course  and his preferences about group or teacher (by default there are no preferences). He can also see, how many EAP-s total he has selected for current semester. ([See draft timetable](https://github.com/henryteigar/course-scheduler/wiki/Draft-timetable-window))
 #### Alternative scenarios
 If no subjects are selected, container shows no courses and number of EAP-s is 0
+
+tasks: [task #20](../issues/20)
 
 ## Use Case 12
 #### Description
@@ -186,6 +204,8 @@ User (Student)
 2. Software places automatically subjects to timetable taking account users preferences about group and teacher
 #### Alternative scenarios
 If there is no possible combination to put subjects to timetable, user is notified about it.
+
+tasks: [task #23](../issues/23)
 
 ## Use Case 13
 #### Description
@@ -204,6 +224,8 @@ User (Student)
 #### Alternative scenarios
 If no groups are available or group is predefined by lecturer, lock button is inactive.
 
+tasks: [task #22](../issues/22)
+
 ## Use Case 14
 #### Description
 in draft timetable student should be able to select which teacher practices he wishes to attend ([See draft timetable](https://github.com/henryteigar/course-scheduler/wiki/Draft-timetable-window))
@@ -221,6 +243,7 @@ User (Student)
 #### Alternative scenarios
 If teacher is predefined or only one teacher is available, lock button is inactive.
 
+tasks: [task #22](../issues/22)
 
 ## Use Case 15
 #### Description
@@ -248,6 +271,8 @@ User (Student)
 #### Alternative scenarios
 If student isn’t registered to any courses, no courses are shown and total EAP is 0.
 
+tasks: [task #25](../issues/25), [task #24](../issues/24)
+
 ## Use Case 17
 #### Description
 Student should be able to see registered courses or courses on draft timetable in a visual representation of timetable.
@@ -266,6 +291,8 @@ User (Student)
 #### Alternative scenarios
 If student isn’t registered to any courses and doesn't have any courses in draft timetable, no courses are shown in timetable.
 
+tasks: [task #18](../issues/18), [task #21](../issues/21), [task #23](../issues/23)
+
 ## Use Case 18
 #### Description
 In visual draft timetable student should be able to change subjects time by dragging subject to available slots. Available slot should be shown by software.
@@ -281,3 +308,5 @@ User (Student)
 4. Subjects time is changed
 #### Alternative scenarios
 If subject has only one available time (the one that student has at the moment), software doesn't show any available slots and time cannot be changed.
+
+tasks: [task #21](../issues/21)
