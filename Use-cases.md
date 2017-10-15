@@ -185,7 +185,7 @@ User (Student)
 1. User clicks on "Place subjects to timetable" button ([See button](https://github.com/henryteigar/course-scheduler/wiki/Add-subjects-to-visual-timetable-button))
 2. Software places automatically subjects to timetable taking account users preferences about group and teacher
 #### Alternative scenarios
-If no there is no possible combination to put subjects to timetable, user is notified about it.
+If there is no possible combination to put subjects to timetable, user is notified about it.
 
 ## Use Case 13
 #### Description
