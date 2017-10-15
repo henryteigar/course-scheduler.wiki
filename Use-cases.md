@@ -87,7 +87,7 @@ User (Student)
 * If a course has too many students and the User clicks "Register to courses" button, then he is notified about it and asked whether he wants to be in queue for current subject, if that is available.
 * If the registration deadline has passed and the User clicks "Register to courses" button, then he is notified about it.
 
-[tasks](../issues/25)
+tasks: [#25](../issues/25)
 
 ## Use Case 6
 #### Description
@@ -99,7 +99,7 @@ User (Student)
 #### Main scenario
 1. There are 3 columns on top of the screen where student can see how many EAP-s he has selected as compulsory, elective and optional courses. Recommended number of EAP-s is also shown. ([See EAP data window](https://github.com/henryteigar/course-scheduler/wiki/EAP-data-window))
 
-[tasks](../issues/2)
+tasks: [#2](../issues/2)
 
 #### Alternative scenarios
 no alternative scenarios
