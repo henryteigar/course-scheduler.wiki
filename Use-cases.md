@@ -148,8 +148,6 @@ User (Student)
 * If there is no such course, software tells: “No courses found”
 * If student makes typo, software wont find course.
 
-
-
 ## Use Case 10
 #### Description
 in search window student should be able to see more information about the course by hovering over it. ([See search window](https://github.com/henryteigar/course-scheduler/wiki/Search-result))
@@ -164,7 +162,7 @@ User (Student)
 #### Alternative scenarios
 no alternative scenarios
 
-## Use Case 12
+## Use Case 11
 #### Description
 Student should be able to see courses that he has in the draft timetable
 #### Preconditions
@@ -175,6 +173,19 @@ User (Student)
 1. Student scrolls down to see draft table courses list, where he can see name of course, subject EAP count, number of students registered to course  and his preferences about group or teacher (by default there are no preferences). He can also see, how many EAP-s total he has selected for current semester. ([See draft timetable](https://github.com/henryteigar/course-scheduler/wiki/Draft-timetable-window))
 #### Alternative scenarios
 If no subjects are selected, container shows no courses and number of EAP-s is 0
+
+## Use Case 12
+#### Description
+in draft timetable student should be able to add subject directly to visual timetable ([See draft timetable](https://github.com/henryteigar/course-scheduler/wiki/Draft-timetable-window))
+#### Preconditions
+* Student has added courses to draft table
+#### Primary actor
+User (Student)
+#### Main scenario
+1. User clicks on "Place subjects to timetable" button ([See button](https://github.com/henryteigar/course-scheduler/wiki/Add-subjects-to-visual-timetable-button))
+2. Software places automatically subjects to timetable taking account users preferences about group and teacher
+#### Alternative scenarios
+If no there is no possible combination to put subjects to timetable, user is notified about it.
 
 ## Use Case 13
 #### Description
@@ -270,16 +281,3 @@ User (Student)
 4. Subjects time is changed
 #### Alternative scenarios
 If subject has only one available time (the one that student has at the moment), software doesn't show any available slots and time cannot be changed.
-
-## Use Case 19
-#### Description
-Student should be able to register to all subjects at the same time in visual timetable.
-#### Preconditions
-* Student has some subjects added to draft timetable
-#### Primary actor
-User (Student)
-#### Main scenario
-1. Student clicks on "Register to subjects in draft timetable" button.
-2. Student is registered to selected subjects
-#### Alternative scenarios
-No alternative scenarios.
