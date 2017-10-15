@@ -23,7 +23,7 @@ Student should be able to register to courses open for registration
 User (Student)
 #### Main scenario
 1. User selects a course he wants to register from a courses list by clicking on a corresponding checkbox. ([See search window](https://github.com/henryteigar/course-scheduler/wiki/Search-result))
-2. User clicks on "register to selected courses" button ([See register to selected courses button](https://github.com/henryteigar/course-scheduler/wiki/Register-to-subject-button))
+2. User clicks on "register to selected courses" button ([See button](https://github.com/henryteigar/course-scheduler/wiki/Register-to-subject-button))
 3. User is registered to subject.
 #### Alternative scenarios
 * User can also add subject to draft timetable by clicking "add course to draft table" button. ([UC-4](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-4)) ([See add course to draft table button](https://github.com/henryteigar/course-scheduler/wiki/Add-subjects-to-draft-button))
@@ -58,7 +58,7 @@ Student should be able to add courses to the draft timetable
 User (Student)
 #### Main scenario
 1. User selects subject that he wants to register from subject list by clicking on corresponding checkbox. ([See search window](https://github.com/henryteigar/course-scheduler/wiki/Search-result))
-2. User clicks on "add course to draft table" button ([See add course to draft table button](https://github.com/henryteigar/course-scheduler/wiki/Add-subjects-to-draft-button))
+2. User clicks on "add course to draft table" button ([See button](https://github.com/henryteigar/course-scheduler/wiki/Add-subjects-to-draft-button))
 3. Selected course is added to drafttable.
 
 #### Alternative scenarios
@@ -231,7 +231,7 @@ student should be able to remove subjects from draft timetable
 User (Student)
 #### Main scenario
 1. Student marks course he wants to remove by clicking on corresponding checkbox (Student can select more than one subject)
-2. Student clicks on “Remove from timetable” button ([see Remove from timetable button](https://github.com/henryteigar/course-scheduler/wiki/Remove-subjects-from-draft-button))
+2. Student clicks on “Remove from timetable” button ([see Remove button](https://github.com/henryteigar/course-scheduler/wiki/Remove-subjects-from-draft-button))
 #### Alternative scenarios
 If no courses are selected, button “Remove from timetable”  is inactive
 
