@@ -19,7 +19,7 @@ As of now, we have only one user role: "Student". There is a possibility that ad
 8. Student should be able to register to courses open for registration. ([UC-2](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-2))
 5. Student should be able to change the course group after registration and before unregistration deadline.
 9. Student should be able to add courses to the draft timetable ([UC-4](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-4))
-10. Student should be able to register to all courses in draft timetable at the same time. ([UC-5](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-5))
+10. Student should be able to register to all subjects at the same time in visual timetable. ([UC-5](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-5))
 11. Student should be able to see, how many EAP-s has he taken.  ([UC-6](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-6))
 12. Student should be able to see recommended amount of EAP-s to take.  ([UC-6](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-6))
 13. Student should be able to see following information about taken and recommended amount of EAP-s:  ([UC-6](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-6))
@@ -51,4 +51,3 @@ As of now, we have only one user role: "Student". There is a possibility that ad
 25. In visual draft timetable student should be able to change subjects time by dragging subject to available slots. Available slot should be shown by software. ([UC-18](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-18))
 26. In visual draft timetable student should be able to see the difference between lectures and practices. ([UC-17](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-17))
 27. In visual draft timetable student should be notified if subjects overlap. ([UC-17](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-17))
-28. Student should be able to register to all subjects at the same time in visual timetable. ([UC-19](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-19))
