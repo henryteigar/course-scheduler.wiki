@@ -93,7 +93,7 @@ Student should be able to see, how many EAP-s he has selected and recommendation
 #### Primary actor
 User (Student)
 #### Main scenario
-1. There are 3 columns on top of the screen where student can see how many EAP-s he has selected as compulsory, elective and optional courses. Recommended number of EAP-s is also shown. ([See prototype](https://github.com/henryteigar/course-scheduler/wiki/Initial-design-and-layout))
+1. There are 3 columns on top of the screen where student can see how many EAP-s he has selected as compulsory, elective and optional courses. Recommended number of EAP-s is also shown. ([See EAP data window](https://github.com/henryteigar/course-scheduler/wiki/EAP-data-window))
 
 #### Alternative scenarios
 no alternative scenarios
