@@ -125,7 +125,7 @@ User (Student)
 * If there is no such course, software tells: “No courses found”
 * If student makes typo, software wont find course.
 
-tasks: [task #10](../issues/10), [task #19](../issues/19)
+tasks: [#10](../issues/10), [#19](../issues/19)
 
 ## Use Case 8
 #### Description
@@ -141,7 +141,7 @@ User (Student)
 #### Alternative scenarios
 no alternative scenarios
 
-tasks: [task #2](../issues/2)
+tasks: [#2](../issues/2)
 
 ## Use Case 9
 #### Description
@@ -176,7 +176,7 @@ User (Student)
 #### Alternative scenarios
 no alternative scenarios
 
-tasks: [task #19](../issues/19)
+tasks: [#19](../issues/19)
 
 ## Use Case 11
 #### Description
@@ -190,7 +190,7 @@ User (Student)
 #### Alternative scenarios
 If no subjects are selected, container shows no courses and number of EAP-s is 0
 
-tasks: [task #20](../issues/20)
+tasks: [#20](../issues/20)
 
 ## Use Case 12
 #### Description
@@ -205,7 +205,7 @@ User (Student)
 #### Alternative scenarios
 If there is no possible combination to put subjects to timetable, user is notified about it.
 
-tasks: [task #23](../issues/23)
+tasks: [#23](../issues/23)
 
 ## Use Case 13
 #### Description
@@ -224,7 +224,7 @@ User (Student)
 #### Alternative scenarios
 If no groups are available or group is predefined by lecturer, lock button is inactive.
 
-tasks: [task #22](../issues/22)
+tasks: [#22](../issues/22)
 
 ## Use Case 14
 #### Description
@@ -243,7 +243,7 @@ User (Student)
 #### Alternative scenarios
 If teacher is predefined or only one teacher is available, lock button is inactive.
 
-tasks: [task #22](../issues/22)
+tasks: [#22](../issues/22)
 
 ## Use Case 15
 #### Description
@@ -271,7 +271,7 @@ User (Student)
 #### Alternative scenarios
 If student isn’t registered to any courses, no courses are shown and total EAP is 0.
 
-tasks: [task #25](../issues/25), [task #24](../issues/24)
+tasks: [#25](../issues/25), [#24](../issues/24)
 
 ## Use Case 17
 #### Description
@@ -291,7 +291,7 @@ User (Student)
 #### Alternative scenarios
 If student isn’t registered to any courses and doesn't have any courses in draft timetable, no courses are shown in timetable.
 
-tasks: [task #18](../issues/18), [task #21](../issues/21), [task #23](../issues/23)
+tasks: [#18](../issues/18), [#21](../issues/21), [#23](../issues/23)
 
 ## Use Case 18
 #### Description
@@ -309,4 +309,4 @@ User (Student)
 #### Alternative scenarios
 If subject has only one available time (the one that student has at the moment), software doesn't show any available slots and time cannot be changed.
 
-tasks: [task #21](../issues/21)
+tasks: [#21](../issues/21)
