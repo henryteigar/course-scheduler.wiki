@@ -6,3 +6,8 @@
     * To test the new functionality simply write some subject title into the search bar and hit 'enter' or click the 'Otsi' button. As demo data is very limited, we added a functionality to type '*' into the search field to fetch all data. You can also search only by part of the whole title.
 * Users can see statistical info about themselves. ([Use Case 6](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-6)). Also due to the restrictions at university side, this is currently only testing data.
 * Brand new layout and design initial implementation.
+
+**Behind the scenes improvements:**
+* Total integration with Travis CI - from build to deploy
+* Systemwide advanced communication pattern implementation - Flux
+* Complete structure boilerplate of all the ReactJs components
