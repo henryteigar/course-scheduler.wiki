@@ -13,3 +13,6 @@
     * [Non-functional requirements](https://github.com/henryteigar/course-scheduler/wiki/Non-functional-requirements)
     * [Use cases](https://github.com/henryteigar/course-scheduler/wiki/Use-cases)
     * [Project Plan](https://github.com/henryteigar/course-scheduler/wiki/Project-plan) 
+* **2nd iteration** - Deadline: 16th of October 2017
+    * Most of the necessary info is written already in the README.ME
+    * LIVE Demo: http://course-scheduler.me:3000
