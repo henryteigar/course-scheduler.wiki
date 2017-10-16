@@ -11,4 +11,4 @@
 * Total integration with Travis CI - from build to deploy
 * Systemwide advanced communication pattern implementation - Flux
 * Complete structure boilerplate of all the ReactJs components
-* Restful API implementation - Api is running on http://course-scheduler.me:3000/api Example: http://course-scheduler.me:3000/api/courses or http://course-scheduler.me:3000/users and so on.
+* Restful API implementation - API is running on http://course-scheduler.me:3000/api Example: http://course-scheduler.me:3000/api/courses
