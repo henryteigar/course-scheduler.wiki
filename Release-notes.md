@@ -12,3 +12,6 @@
 * Systemwide advanced communication pattern implementation - Flux
 * Complete structure boilerplate of all the ReactJs components
 * Restful API implementation - API is running on http://course-scheduler.me:3000/api Example: http://course-scheduler.me:3000/api/courses
+
+**Known bugs**
+* There shouldn't be any direct bugs, but as the baseURL in out application is currently fixed to course-scheduler.me, then in some operations there will be connection errors in local development environments (not in LIVE demo). This will be fixed as soon as possible.
