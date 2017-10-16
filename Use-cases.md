@@ -122,7 +122,6 @@ User (Student)
       * Info about maximum number of students and current registered number of students.
       * Course cancellation deadline
 #### Alternative scenarios
-* If there is no such course, software tells: “No courses found”
 * If student makes typo, software wont find course.
 
 tasks: [#10](../issues/10), [#19](../issues/19)
