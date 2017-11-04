@@ -1,6 +1,6 @@
 ## Use Case 1
 #### Description
-Student should be able to log into our system with their current UT (ÕIS 1) credentials.
+Student should be able to log into our system with their current UT (ÕIS) credentials (although connection with ÕIS 1/2 may be delayed due to client side legal restrictions)
 #### Preconditions
 * User is on log in page
 #### Primary actor
@@ -19,7 +19,7 @@ tasks: [#12](../issues/12)
 #### Description
 Student should be able to register to courses open for registration
 #### Preconditions
-* User is logged in ÕIS 2 and is on registration page with available courses.
+* User is logged in to course scheduler and is on registration page with available courses.
 * Course is available for registration
 #### Primary actor
 User (Student)
@@ -57,7 +57,7 @@ tasks: [#25](../issues/25)
 #### Description
 Student should be able to add courses to the draft timetable
 #### Preconditions
-* User is logged in ÕIS 2 and on registration page with available subjects.
+* User is logged in to Course Scheduler and on registration page with available subjects.
 * Subject is available for registration
 #### Primary actor
 User (Student)
@@ -130,7 +130,7 @@ tasks: [#10](../issues/10), [#19](../issues/19)
 #### Description
 Student should be able to use advanced search
 #### Preconditions
-* User is logged in ÕIS 2 and on registration page.
+* User is logged in to Course Scheduler and on registration page.
 #### Primary actor
 User (Student)
 #### Main scenario
@@ -146,7 +146,7 @@ tasks: [#2](../issues/2)
 #### Description
 Student should have additional search
 #### Preconditions
-* User is logged in ÕIS 2 and on registration page.
+* User is logged in to Course Scheduler and on registration page.
 #### Primary actor
 User (Student)
 #### Main scenario
