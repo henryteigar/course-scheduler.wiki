@@ -2,7 +2,7 @@
 #### Description
 Student should be able to log into our system with their current UT (ÕIS) credentials (although connection with ÕIS 1/2 may be delayed due to client side legal restrictions)
 #### Preconditions
-* User is on log in page
+* User is on log in page ([See login page ](https://i.imgur.com/DFXtVQZ.png)
 #### Primary actor
 User (Student)
 #### Main scenario
