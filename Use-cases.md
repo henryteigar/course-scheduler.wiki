@@ -1,17 +1,11 @@
 ## Table of contents
 [UC-1 Logging into system using UT credentials](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-1)  
-[UC-2 Register to courses open for registration](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-2)
-
-[UC-3 Unregister from courses](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-3)
-
-[UC-4 Adding courses to draft timetable](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-4)
-
-[UC-5 Register to all courses in draft timetable](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-5)
-
-[UC-6 See number of EAP-s student has selected](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-6)
-
-[UC-7 Search courses](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-7)
-
+[UC-2 Register to courses open for registration](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-2)  
+[UC-3 Unregister from courses](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-3)  
+[UC-4 Adding courses to draft timetable](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-4)  
+[UC-5 Register to all courses in draft timetable](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-5)  
+[UC-6 See number of EAP-s student has selected](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-6)  
+[UC-7 Search courses](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-7)  
 [UC-8 Advanced search](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-8)
 
 
