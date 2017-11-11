@@ -16,5 +16,5 @@ User (Student)
 #### Alternative scenarios
 * If user clicks "no" in confirmation window, confirmation window is closed and he is redirected back to subjects list menu
 
-tasks: [#25](../issues/25)
+tasks: [#25](../issues/25)  
 tests: [#79](../issues/79)
