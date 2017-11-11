@@ -12,4 +12,5 @@ User (Student)
 #### Alternative scenarios
 * User can also add subject to draft timetable by clicking "add course to draft table" button. ([UC-4](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-4)) ([See add course to draft table button]( https://i.imgur.com/Ocb85NF.png))
 
-tasks: [#25](../issues/25)
+tasks: [#25](../issues/25), [#56](../issues/56)
+tests: [#79](../issues/79)
