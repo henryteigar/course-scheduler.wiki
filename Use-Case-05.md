@@ -13,4 +13,5 @@ User (Student)
 * If a course has too many students and the User clicks "Register to courses" button, then he is notified about it and asked whether he wants to be in queue for current subject, if that is available.
 * If the registration deadline has passed and the User clicks "Register to courses" button, then he is notified about it.
 
-tasks: [#25](../issues/25)
+tasks: [#25](../issues/25)  
+tests: [#80](../issues/80)
