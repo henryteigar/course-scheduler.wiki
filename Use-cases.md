@@ -6,8 +6,17 @@
 [UC-5 Register to all courses in draft timetable](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-5)  
 [UC-6 See number of EAP-s student has selected](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-6)  
 [UC-7 Search courses](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-7)  
-[UC-8 Advanced search](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-8)
-
+[UC-8 Advanced search](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-8)  
+[UC-9 Additional search](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-9)  
+[UC-10 Course information on hovering](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-10)  
+[UC-11 See courses in draft table](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-11)  
+[UC-12 Adding course directly to timetable](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-12)  
+[UC-13 Select group student wants to attend](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-13)  
+[UC-14 Select teacher, whose practises student wants to atted](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-14)  
+[UC-15 Remove subjects from draft timetable](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-15)  
+[UC-16 See registered courses](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-16)  
+[UC-17 See courses in visual timetable](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-17)  
+[UC-18 Change subjects time in visual timetable](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-18)  
 
 ## Use Case 1
 #### Description
