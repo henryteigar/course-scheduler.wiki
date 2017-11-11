@@ -10,4 +10,5 @@ User (Student)
 #### Alternative scenarios
 If there is no possible combination to put subjects to timetable, user is notified about it.
 
-tasks: [#23](../issues/23)
+tasks: [#23](../issues/23)  
+tests: [#82](../issues/82)   
