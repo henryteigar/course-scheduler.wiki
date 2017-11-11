@@ -15,3 +15,6 @@ User (Student)
 #### Alternative scenarios
 * If there is no such course, software tells: “No courses found”
 * If student makes typo, software wont find course.
+
+tasks: [#54](../issues/54)  
+tests: [#74](../issues/74)  
