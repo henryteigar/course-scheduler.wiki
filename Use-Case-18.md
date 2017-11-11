@@ -13,4 +13,5 @@ User (Student)
 #### Alternative scenarios
 If subject has only one available time (the one that student has at the moment), software doesn't show any available slots and time cannot be changed.
 
-tasks: [#21](../issues/21)
+tasks: [#21](../issues/21)  
+tests: [#82](../issues/82)  
