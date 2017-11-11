@@ -1,3 +1,6 @@
+## Table of contents
+
+
 ## Use Case 1
 #### Description
 Student should be able to log into our system with their current UT (ÕIS) credentials (although connection with ÕIS 1/2 may be delayed due to client side legal restrictions)
