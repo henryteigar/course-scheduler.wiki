@@ -14,4 +14,5 @@ User (Student)
 #### Alternative scenarios
 If teacher is predefined or only one teacher is available, lock button is inactive.
 
-tasks: [#22](../issues/22)
+tasks: [#22](../issues/22), [#58](../issues/58)  
+tests: [#80](../issues/80)
