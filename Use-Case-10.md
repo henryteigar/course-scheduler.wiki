@@ -11,4 +11,5 @@ User (Student)
 #### Alternative scenarios
 no alternative scenarios
 
-tasks: [#19](../issues/19)
+tasks: [#19](../issues/19)  
+tests: [#74](../issues/74) - this test tests only API endpoint for course. 
