@@ -15,4 +15,5 @@ User (Student)
 #### Alternative scenarios
 If student isn’t registered to any courses and doesn't have any courses in draft timetable, no courses are shown in timetable.
 
-tasks: [#18](../issues/18), [#21](../issues/21), [#23](../issues/23)
+tasks: [#18](../issues/18), [#21](../issues/21), [#23](../issues/23)  
+tests: [#82](../issues/82)
