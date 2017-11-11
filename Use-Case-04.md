@@ -13,4 +13,5 @@ User (Student)
 #### Alternative scenarios
 If user doesn't select any subjects, "add course to draft table" is inactive
 
-tasks: [#22](../issues/22)
+tasks: [#22](../issues/22)  
+tests: [#80](../issues/80)  
