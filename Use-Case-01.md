@@ -12,5 +12,5 @@ User (Student)
 * If inserted Username or Password is incorrect, then the system will notify that the Username or Password is incorrect.
 * If the Username or Password field is left empty, then the system will notify that the Username or Password field is empty.
 
-tasks: [#12](../issues/12)
+tasks: [#12](../issues/12)  
 tests: [#75](../issues/75)
