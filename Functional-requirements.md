@@ -26,19 +26,19 @@ As of now, we have only one user role: "Student". There is a possibility that ad
       * How many of EAP-s should be covered with compulsory courses
       * How many of EAP-s should be covered with elective courses
       * How many of EAP-s should be covered with optional courses
-14. Student should be able to see courses that he has in the draft timetable in a separate container. In container there should be following information about the subject: ([UC-11](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-11))
+14. Student should be able to see courses that he has in the draft timetable in a separate container. In container there should be following information about the subject:
       * Name of the course
       * Subject EAP count
       * Number of students registered to the course
       * Students preference of the group he wants to attend
       * Students preference of teacher
-15. In container with selected subjects in draft timetable student should be able to select what group he wants to attend ([UC-13](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-13))
-16. In container with selected subjects in draft timetable student should be able to select which teacher practices he wishes to attend. ([UC-14](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-14))
-17. In container with selected subjects in draft timetable student should be able to remove subjects from draft timetable ([UC-15](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-15))
-18. In container with selected subjects in draft timetable student should be able to see how many EAP-s he has selected. ([UC-11](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-11))
-19. In container with selected subjects in draft timetable student should be able directly add subjects to visual timetable ([UC-12](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-12))
-20. Student should be able to remove subjects from draft. ([UC-15](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-15))
-21. Student should be able to see courses that he has registered to in different container. In container there should be following information about the subject: ([UC-16](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-16))
+15. In container with selected subjects in draft timetable student should be able to select what group he wants to attend ([UC-12](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-12))
+16. In container with selected subjects in draft timetable student should be able to select which teacher practices he wishes to attend. ([UC-13](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-13))
+17. In container with selected subjects in draft timetable student should be able to remove subjects from draft timetable ([UC-14](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-14))
+18. In container with selected subjects in draft timetable student should be able to see how many EAP-s he has selected.
+19. In container with selected subjects in draft timetable student should be able directly add subjects to visual timetable ([UC-11](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-11))
+20. Student should be able to remove subjects from draft. ([UC-14](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-14))
+21. Student should be able to see courses that he has registered to in different container. In container there should be following information about the subject:
       * Name of the course
       * Subject EAP count
       * Group he registered to
@@ -46,8 +46,8 @@ As of now, we have only one user role: "Student". There is a possibility that ad
       * Course cancellation deadline
 
 22. In registered subjects container student should be able to unregister from courses ([UC-3](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-3))
-23. In registered subjects container student should be able to see, how many EAP-s he has taken ([UC-16](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-16))
-24. Student should be able to see registered courses or courses on draft timetable in a visual representation of timetable. ([UC-17](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-17))
-25. In visual draft timetable student should be able to change subjects time by dragging subject to available slots. Available slot should be shown by software. ([UC-18](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-18))
-26. In visual draft timetable student should be able to see the difference between lectures and practices. ([UC-17](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-17))
-27. In visual draft timetable student should be notified if subjects overlap. ([UC-17](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-17))
+23. In registered subjects container student should be able to see, how many EAP-s he has taken
+24. Student should be able to see registered courses or courses on draft timetable in a visual representation of timetable. ([UC-15](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-15))
+25. In visual draft timetable student should be able to change subjects time by dragging subject to available slots. Available slot should be shown by software. ([UC-16](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-16))
+26. In visual draft timetable student should be able to see the difference between lectures and practices. ([UC-15](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-15))
+27. In visual draft timetable student should be notified if subjects overlap. ([UC-15](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-15))
