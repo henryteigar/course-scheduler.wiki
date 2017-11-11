@@ -1,6 +1,5 @@
 ## Table of contents
 [UC-1 Logging into system using UT credentials](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-1)
-
 [UC-2 Register to courses open for registration](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-2)
 
 [UC-3 Unregister from courses](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-3)
