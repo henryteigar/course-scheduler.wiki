@@ -39,6 +39,7 @@ Some visual representation of the dataset we created:
 ![](https://i.imgur.com/sHxwoJi.png)
 All these tiny squares are individual tables in our relational database and we created a ton of testdata (which is not 1:1 with real data - eg lecturers are matched with random courses etc). I can safely say that the dataset creation alone took several days and lots of sleepless nights to build. 
 
+Also an initial documentation for our API endpoints is accessible from here: https://docs.google.com/document/d/14MRqb4is_x1VUNfQe8Kk2YmJyJNppF8o3-Pp62UPPzQ/edit#heading=h.tn6awjdf7deh
 
 ## 2nd iteration
 **Live demo:** http://course-scheduler.me:3000
