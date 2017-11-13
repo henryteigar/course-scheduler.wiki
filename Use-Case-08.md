@@ -6,7 +6,7 @@ Student should be able to use advanced search
 User (Student)
 #### Main scenario
 1. Student clicks on advanced search ([See advanced search button](https://i.imgur.com/JrAxMXg.png))
-2. Advanced search window opens
+2. Advanced search window opens ([Expanded advanced search](https://i.imgur.com/eA4ZJv8.png))
 
 #### Alternative scenarios
 no alternative scenarios
