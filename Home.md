@@ -26,4 +26,5 @@
     * [Testing](https://github.com/henryteigar/course-scheduler/wiki/Testing)
     * [All Use Cases (Detailed requirements)](https://github.com/henryteigar/course-scheduler/wiki/Use-cases)
     * Scope tasks: [4th iteration tasks](https://github.com/henryteigar/course-scheduler/issues?q=is%3Aopen+is%3Aissue+milestone%3A%224th+iteration%22)
+    * [Final Scope](https://github.com/henryteigar/course-scheduler/wiki/Final-Scope)
 
