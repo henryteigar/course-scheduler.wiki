@@ -6,8 +6,9 @@ One of the key differences in the registration process is the newly introduced c
 For example: if a user wants register to specific course, he/she can first add it to the drafts table. In the drafts table user should be able to select between different groups and if satisfied, then finally register. In the drafts table, user will be able to also auto select courses to find optimal times.
 Of course user can still directly register/unregister to courses as before. 
 
-**New features:**
 **NB!** As the software is still in very early beta, then we currently fully support only chrome browser. In other browsers there can be some minor visual problems.
+
+**New features:**
 
 * **Detail search**
     * Detail search has been added to the search options. 
