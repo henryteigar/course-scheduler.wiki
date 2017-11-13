@@ -19,3 +19,4 @@
     * [Link to CI](https://travis-ci.com/henryteigar/course-scheduler)
     * [Release notes](https://github.com/henryteigar/course-scheduler/wiki/Release-notes)
     * **Scope:** [3rd iteration tasks](https://github.com/henryteigar/course-scheduler/issues?q=is%3Aopen+is%3Aissue+milestone%3A%223rd+iteration%22) and [4th iteration tasks](https://github.com/henryteigar/course-scheduler/issues?q=is%3Aopen+is%3Aissue+milestone%3A%224th+iteration%22) All time estimates are written under tasks.
+* **3rd iteration** - Deadline: 13nth of October 2017
