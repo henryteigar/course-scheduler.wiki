@@ -2,7 +2,8 @@
 **Live demo:** http://course-scheduler.me:3000
 
 **New features:**
-* adasd
+* **Detail search**
+asasdsad
 
 ## 2nd iteration
 **Live demo:** http://course-scheduler.me:3000
