@@ -1,5 +1,5 @@
 ## 3rd iteration
-**Live demo:** http://course-scheduler.me:3000
+**Live demo:** http://course-scheduler.me:3000  
 **Just for information:** If the data will not be visible in our application, please contact us. Most probably there has been some runtime error in our server. This however will hopefully be very unlikely to happen. 
 
 **Little explanation, how the program should work in the final iteration (not yet in this iteration) So it would be more easy to understand what we did for this iteration.**
