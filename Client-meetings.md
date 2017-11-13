@@ -26,3 +26,13 @@
 * Duration: ~60min
 * Attendees: Client, Henry, Janar
 * Technical discussion about ÕIS 1 and 2 database structure and permissions.
+
+### 03.11
+* Duration: ~60min
+* Attendees: Client, Henry, Janar
+* General discussion about ÕIS1 and ÕIS2 connection details
+
+### 08.11
+* Duration: ~60min
+* Attendees: Client, Henry, Janar, Karl
+* Technical discussion about ÕIS 1 API endpoints
