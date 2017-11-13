@@ -37,6 +37,8 @@ Of course user can still directly register/unregister to courses as before.
 Definitely the biggest challenge was to mimic ÕIS data endpoints (as the development teams from ÕIS have not yet implemented these). For this we created a huge data structure and setup a mock server to mock ÕIS potential api endpoints. We created a conversion methods to integrate more easily different data structures (eg ÕIS1 and ÕIS2) with out internal API. 
 Some visual representation of the dataset we created:
 ![](https://i.imgur.com/sHxwoJi.png)
+All these tiny squares are individual tables in our relational database and we created a ton of testdata (which is not 1:1 with real data - eg lecturers are matched with random courses etc). I can safely say that the dataset creation alone took several days and lots of sleepless nights to build. 
+
 
 ## 2nd iteration
 **Live demo:** http://course-scheduler.me:3000
