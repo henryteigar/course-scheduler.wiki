@@ -26,6 +26,12 @@ Of course user can still directly register/unregister to courses as before.
 * **Registered courses table**
     * A new table called "Registered courses" has been added.
     * There is a option to cancel the registration by clicking the red cross beside the course row. 
+* **Timetable**
+    * One of the most challenging feature is definitely the timetable addition. In this version we managed to develop the version of timetable which is capable of programatically display all the courses (including course name, time, group name, type, location etc.) in the registered and drafts table. 
+    * At this point the button "Register draft courses" below the timetable is disabled and waits for future developments.
+* **Login screen**
+    * Login functionality is implemented but currently switched off due to data shortage from OIS development teams.
+    * However the login screen can be accessed from http://course-scheduler.me:3000/login and "Sign in" button will simply redirect the user to main page (without logging in) 
 
 ## 2nd iteration
 **Live demo:** http://course-scheduler.me:3000
