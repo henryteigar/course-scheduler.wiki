@@ -11,7 +11,7 @@ Of course user can still directly register/unregister to courses as before.
 **New features:**
 
 * **Primary search filters**
-    * One of the biggest advantages in new ÕIS course registration system will also be the much more simplifies search capabilities. So in this release there is now a possibility to choose between three major filters: "All" - all courses over the university, "Obligatory courses" - Courses which are in your curricula and which are compulsory to take, "Elective" - List of all of your elective courses.
+    * One of the biggest advantages in new ÕIS course registration system will also be the much more simplifies search capabilities. So in this release there is now a possibility to choose between three major filters: "All" - all courses over the university, "Obligatory courses" - Courses which are in your curricula and which are compulsory to take, "Elective" - List of all of your elective courses. ![primary](https://i.imgur.com/wLxaYC0.png)
 * **Detail search**
     * Detail search has been added to the search options. 
     * Detailed search can be opened from the button under the main search button: ![detail](https://i.imgur.com/vCQh2q7.png?1)
