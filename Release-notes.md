@@ -1,3 +1,9 @@
+## 3rd iteration
+**Live demo: http://course-scheduler.me:3000
+
+**New features:**
+* adasd
+
 ## 2nd iteration
 **Live demo:** http://course-scheduler.me:3000
 
