@@ -7,9 +7,19 @@ For example: if a user wants register to specific course, he/she can first add i
 Of course user can still directly register/unregister to courses as before. 
 
 **New features:**
+**NB!** As the software is still in very early beta, then we currently fully support only chrome browser. In other browsers there can be some minor visual problems.
+
 * **Detail search**
     * Detail search has been added to the search options. 
     * Detailed search can be opened from the button under the main search button: ![detail](https://i.imgur.com/vCQh2q7.png?1)
+* ** "Add to draft" and "Register to chosen courses" options have been added to the search area. 
+    * To register or add a course to the drafts, you need to select the checkbox before the course name.
+    * If course is already in drafts or registered tables, one can still see the course from search results, but cannot add it again (this is intended to be like that).
+    * If user registers directly to the course (by clicking "Register to chosen courses" the there will be additional popup window where user has to choose the desired group.
+* **Draft table**
+    * A new table called "Courses in draft" was added.
+    * Currently there is still missing the option to select desired groups in the draft table, but one can successfully still remove the course from the drafts table by selecting one or more of the courses and hitting the button "Remove from draft"
+    * In this point of development the button "Put courses to timetable" has been disabled and the draft courses will be put instantly to the visual timetable.
 
 ## 2nd iteration
 **Live demo:** http://course-scheduler.me:3000
