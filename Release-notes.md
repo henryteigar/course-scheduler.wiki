@@ -42,12 +42,13 @@ All these tiny squares are individual tables in our relational database and we c
 
 Also an initial documentation for our API endpoints is accessible from here: https://docs.google.com/document/d/14MRqb4is_x1VUNfQe8Kk2YmJyJNppF8o3-Pp62UPPzQ/edit#heading=h.tn6awjdf7deh
 
-**Known bugs**
-[Bug issues](https://github.com/henryteigar/course-scheduler/issues?q=is%3Aopen+is%3Aissue+label%3Abug)
-
 **Changes in scope and wiki in this iteration**
 We did complete most of the tasks we hoped to complete. During the development we created very many new tasks as new problems and bugs arised constantly . There were many unforeseen drawbacks we didn't count for.
 We moved some drafts preference and auto group finding possibilities to the next iteration. 
+
+**Known bugs**
+[Bug issues](https://github.com/henryteigar/course-scheduler/issues?q=is%3Aopen+is%3Aissue+label%3Abug)
+Also not considered bugs, but as mentioned before, we still can't select preferred groups for drafts. We still can't register draft courses (we can however directly register from the search panel). Also some data (eg registered people count eg do not yet update. 
 
 **Conclusion**
 It is now possible to complete a full circle: 
