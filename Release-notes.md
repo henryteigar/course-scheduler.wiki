@@ -45,6 +45,16 @@ Also an initial documentation for our API endpoints is accessible from here: htt
 **Known bugs**
 [Bug issues](https://github.com/henryteigar/course-scheduler/issues?q=is%3Aopen+is%3Aissue+label%3Abug)
 
+**Changes in scope and wiki in this iteration**
+We did complete most of the tasks we hoped to complete. During the development we created very many new tasks as new problems and bugs arised constantly . There were many unforeseen drawbacks we didn't count for.
+We moved some drafts preference and auto group finding possibilities to the next iteration. 
+
+**Conclusion**
+It is now possible to complete a full circle: 
+1) Register to course or add to drafts
+2) During registering you can select groups
+3) You can unregister or remove course from drafts
+
 ## 2nd iteration
 **Live demo:** http://course-scheduler.me:3000
 
