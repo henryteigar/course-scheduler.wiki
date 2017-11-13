@@ -1,9 +1,15 @@
 ## 3rd iteration
 **Live demo:** http://course-scheduler.me:3000
 
+**Little explanation, how the program should work in the final iteration (not yet in this iteration) So it would be more easy to understand what we did for this iteration.**
+One of the key differences in the registration process is the newly introduced concept "drafts". Drafts should help to solve the process of choosing the right groups and timings for the registered courses. 
+For example: if a user wants register to specific course, he/she can first add it to the drafts table. In the drafts table user should be able to select between different groups and if satisfied, then finally register. In the drafts table, user will be able to also auto select courses to find optimal times.
+Of course user can still directly register/unregister to courses as before. 
+
 **New features:**
 * **Detail search**
-    * adsad
+    * Detail search has been added to the search options. 
+    * Detailed search can be opened from the button under the main search button: ![detail](https://i.imgur.com/vCQh2q7.png?1)
 
 ## 2nd iteration
 **Live demo:** http://course-scheduler.me:3000
