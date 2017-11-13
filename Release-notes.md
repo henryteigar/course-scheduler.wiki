@@ -8,7 +8,7 @@ Of course user can still directly register/unregister to courses as before.
 
 **NB!** As the software is still in very early beta, then we currently fully support only chrome browser. In other browsers there can be some minor visual problems.
 
-**New features:**
+**New visible features:**
 
 * **Primary search filters**
     * One of the biggest advantages in new ÕIS course registration system will also be the much more simplifies search capabilities. So in this release there is now a possibility to choose between three major filters: "All" - all courses over the university, "Obligatory courses" - Courses which are in your curricula and which are compulsory to take, "Elective" - List of all of your elective courses. ![primary](https://i.imgur.com/wLxaYC0.png)
@@ -32,6 +32,11 @@ Of course user can still directly register/unregister to courses as before.
 * **Login screen**
     * Login functionality is implemented but currently switched off due to data shortage from OIS development teams.
     * However the login screen can be accessed from http://course-scheduler.me:3000/login and "Sign in" button will simply redirect the user to main page (without logging in) 
+
+**New behind the scenes development:**
+Definitely the biggest challenge was to mimic ÕIS data endpoints (as the development teams from ÕIS have not yet implemented these). For this we created a huge data structure and setup a mock server to mock ÕIS potential api endpoints. We created a conversion methods to integrate more easily different data structures (eg ÕIS1 and ÕIS2) with out internal API. 
+Some visual representation of the dataset we created:
+![](https://i.imgur.com/sHxwoJi.png)
 
 ## 2nd iteration
 **Live demo:** http://course-scheduler.me:3000
