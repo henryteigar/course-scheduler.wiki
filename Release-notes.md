@@ -42,6 +42,9 @@ All these tiny squares are individual tables in our relational database and we c
 
 Also an initial documentation for our API endpoints is accessible from here: https://docs.google.com/document/d/14MRqb4is_x1VUNfQe8Kk2YmJyJNppF8o3-Pp62UPPzQ/edit#heading=h.tn6awjdf7deh
 
+**Known bugs**
+[Bug issues](https://github.com/henryteigar/course-scheduler/issues?q=is%3Aopen+is%3Aissue+label%3Abug)
+
 ## 2nd iteration
 **Live demo:** http://course-scheduler.me:3000
 
