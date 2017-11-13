@@ -3,7 +3,7 @@
 
 **New features:**
 * **Detail search**
-** adsad
+    * adsad
 
 ## 2nd iteration
 **Live demo:** http://course-scheduler.me:3000
