@@ -10,6 +10,8 @@ Of course user can still directly register/unregister to courses as before.
 
 **New features:**
 
+* **Primary search filters**
+    * One of the biggest advantages in new ÕIS course registration system will also be the much more simplifies search capabilities. So in this release there is now a possibility to choose between three major filters: "All" - all courses over the university, "Obligatory courses" - Courses which are in your curricula and which are compulsory to take, "Elective" - List of all of your elective courses.
 * **Detail search**
     * Detail search has been added to the search options. 
     * Detailed search can be opened from the button under the main search button: ![detail](https://i.imgur.com/vCQh2q7.png?1)
@@ -18,9 +20,12 @@ Of course user can still directly register/unregister to courses as before.
     * If course is already in drafts or registered tables, one can still see the course from search results, but cannot add it again (this is intended to be like that).
     * If user registers directly to the course (by clicking "Register to chosen courses" the there will be additional popup window where user has to choose the desired group.
 * **Draft table**
-    * A new table called "Courses in draft" was added.
+    * A new table called "Courses in draft" has been added.
     * Currently there is still missing the option to select desired groups in the draft table, but one can successfully still remove the course from the drafts table by selecting one or more of the courses and hitting the button "Remove from draft"
     * In this point of development the button "Put courses to timetable" has been disabled and the draft courses will be put instantly to the visual timetable.
+* **Registered courses table**
+    * A new table called "Registered courses" has been added.
+    * There is a option to cancel the registration by clicking the red cross beside the course row. 
 
 ## 2nd iteration
 **Live demo:** http://course-scheduler.me:3000
