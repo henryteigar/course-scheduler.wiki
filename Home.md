@@ -21,3 +21,4 @@
     * Wiki pages that are common in all iterations are under "General pages" (above)
     * [Release notes](https://github.com/henryteigar/course-scheduler/wiki/Release-notes)
     * [Testing](https://github.com/henryteigar/course-scheduler/wiki/Testing)
+    * Scope: [4th iteration tasks](https://github.com/henryteigar/course-scheduler/issues?q=is%3Aopen+is%3Aissue+milestone%3A%224th+iteration%22)
