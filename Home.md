@@ -30,5 +30,5 @@
 * **Peer review** - Deadline: 27th of November 2017
     * [Peer review](https://docs.google.com/document/d/13p5dcnbt8GgdaAlw7D2b6YcOM4UmluycmLxsejfui9U/edit)
 * **4th iteration** - Deadline: 11th of December 2017
-    * 
+    * [Non-functional requirements verification]()
 
