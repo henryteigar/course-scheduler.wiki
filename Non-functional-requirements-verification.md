@@ -5,4 +5,4 @@ To test performance requirements of our application we used [Jmeter](http://jmet
 To test the non-functional requirement we recorded steps, that user would do in order to search for subjects. After that we run recorded script on thread group of 100 users (similar number of users per minute that ÕIS has during registration time).
 
 Test plan configuration is shown on the following screenshot.
-[](https://i.imgur.com/Rk4Q42e.png)
+![](https://i.imgur.com/Rk4Q42e.png)
