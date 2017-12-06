@@ -15,6 +15,6 @@ Here you can see, that searching functionality works really well. API average re
 
 The most time was spent on actually getting to the main page (http://course-scheduler.me:3000). That however is not a problem, since our application will be part of bigger system and not self standing web app.
 
-Summary graph is shown on the following screenshot (searching courses is marked as yellow line)
+Summary graph is shown on the following screenshot. Y-scale is response time in milliseconds. Searching courses is marked as yellow line.
 ![](https://i.imgur.com/xkq0TN2.png)
 [Link to full size image](https://imgur.com/a/7DJLI)
