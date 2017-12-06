@@ -9,8 +9,8 @@ Test plan configuration is shown on the following screenshot.
 
 ### Results
 Summary report is shown on the following screenshot
-![](https://i.imgur.com/e9xMGrx.png)
+![](https://i.imgur.com/aaK58W5.png)
 
-Here you can see, that searching functionality works really well (Searching functionality is the last row with label http://course-scheduler.me:3000/api/courses?q=computer. q=computer means that input into searching field was "computer"). You can see, that API average response time for searching was 252 milliseconds (0.2 seconds), which is very good.
+Here you can see, that searching functionality works really well. API average response time for searching was 252 milliseconds (0.2 seconds), which is very good.
 
 The most time was spent on actually getting to the main page (http://course-scheduler.me:3000). That however is not a problem, since our application will be part of bigger application and not self standing web app.
