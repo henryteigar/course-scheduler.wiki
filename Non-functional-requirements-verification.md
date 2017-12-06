@@ -17,3 +17,4 @@ The most time was spent on actually getting to the main page (http://course-sche
 
 Summary graph is shown on the following screenshot (searching courses is marked as yellow line)
 ![](https://i.imgur.com/xkq0TN2.png)
+[Link to full size image](https://imgur.com/a/7DJLI)
