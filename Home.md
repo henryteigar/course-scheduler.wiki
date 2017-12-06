@@ -20,7 +20,7 @@
 * **2nd iteration** - Deadline: 16th of October 2017
     * **Scope:** [3rd iteration tasks](https://github.com/henryteigar/course-scheduler/issues?q=is%3Aopen+is%3Aissue+milestone%3A%223rd+iteration%22) and [4th iteration tasks](https://github.com/henryteigar/course-scheduler/issues?q=is%3Aopen+is%3Aissue+milestone%3A%224th+iteration%22) All time estimates are written under tasks.
     * [Release notes](https://github.com/henryteigar/course-scheduler/wiki/Release-notes)
-* **3rd iteration** - Deadline: 13th of October 2017
+* **3rd iteration** - Deadline: 13th of November 2017
     * Wiki pages that are common in all iterations are under "General pages" (above)
     * [Release notes](https://github.com/henryteigar/course-scheduler/wiki/Release-notes)
     * [Testing](https://github.com/henryteigar/course-scheduler/wiki/Testing)
@@ -29,3 +29,6 @@
     * [Final Scope](https://github.com/henryteigar/course-scheduler/wiki/Final-Scope)
 * **Peer review** - Deadline: 27th of November 2017
     * [Peer review](https://docs.google.com/document/d/13p5dcnbt8GgdaAlw7D2b6YcOM4UmluycmLxsejfui9U/edit)
+* **4th iteration** - Deadline: 11th of December 2017
+    * 
+
