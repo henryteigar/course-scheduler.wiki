@@ -39,13 +39,6 @@ These tasks cover non-functional requirements:
 
 ### Results
 All testers managed the tasks required of them.
-Most common comments by students:
-* It is much easier to register for subjects, because you can do everything in one window.
-* It is easier to register for subjects, because you can see and access every process in one window.
-* Design is much more pleasant to eyes than ÕIS 1.
-* Advanced search seemed to be a little bit messy.
-
-Most common comments by non-students:
-* It was quite easy
-* Design was nice
-* There should be some tutorial on how to do it
+Some issues that were pointed:
+* Advanced search seemed messy
+* Some testers pointed out, that it would be great to have some tutorial on how to use this software
