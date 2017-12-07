@@ -22,3 +22,30 @@ Summary graph is shown on the following screenshot. Y-scale is response time in 
 ## Usability testing
 
 For usability testing we had 6 users, 3 students currently studying in University and 3 non-students. The goal of testing was to see whether students, who already have experience in registering for subjects and using ÕIS 1 in general will find new registration approach easier and more comfortable than previous. Also we wanted to see whether users, who have not yet used ÕIS 1 and don't know about registration for courses will be able to figure out how to use our software (The idea is that first year students should feel confident and comfortable using this software). 
+
+### Method description
+
+We briefly explained, what our software is doing. After that testers were given a laptop with the application running and were asked to do various tasks as a regular user:
+* Register for the subject (testers were given name of the subject)
+* Register for any elective course you wish
+* Register for any masters course of this year
+* Add subjects to draft timetable (testers were given name of the subject)
+* Lock groups of your choice
+* Register to all subjects in draft timetable
+
+These tasks cover non-functional requirements:
+* User should be able to register for courses in draft timetable with 1 click
+* Registration for random course should not take over 10 clicks
+
+### Results
+All testers managed the tasks required of them.
+Most common comments by students:
+* It is much easier to register for subjects, because you can do everything in one window.
+* It is easier to register for subjects, because you can see and access every process in one window.
+* Design is much more pleasant to eyes than ÕIS 1.
+* Advanced search seemed to be a little bit messy.
+
+Most common comments by non-students:
+* It was quite easy
+* Design was nice
+* There should be some tutorial on how to do it
