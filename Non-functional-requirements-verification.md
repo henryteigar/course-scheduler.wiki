@@ -38,7 +38,10 @@ These tasks cover non-functional requirements:
 * Registration for random course should not take over 10 clicks
 
 ### Results
-All testers managed the tasks required of them.
+All testers managed the tasks required of them. All testers managed to register for courses in draft timetable in 1 click. Registration for random course took on average 7 clicks.
+
 Some issues that were pointed:
-* Advanced search seemed messy
-* Some testers pointed out, that it would be great to have some tutorial on how to use this software
+* Some testers pointed out, that they would like to have tutorial on using this software.
+* One tester mentioned, that software design seemed a little bit complicated. Since this software is going to be integrated with ÕIS 2.0 design will change to suit more whole application, so there is no need to change it.
+
+Overall testers were happy with product. All student testers said, that this software was much easier to use than ÕIS 1. Non-student testers said, that software is easy to use. 
