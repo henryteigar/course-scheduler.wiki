@@ -44,4 +44,4 @@ Some issues that were pointed:
 * Some testers pointed out, that they would like to have tutorial on using this software.
 * One tester mentioned, that software design seemed a little bit messy (too much blank space and unnecessary sidebar). Since this software is going to be integrated with ÕIS 2.0, design will change to suit more whole application, so there is no need to change it.
 
-Overall testers were happy with product. All student testers said, that this software was much easier to use than ÕIS 1. Non-student testers said, that software is easy to use. 5 testers also said, that they liked design and colors of application.
+Overall testers were happy with product. All student testers said, that this software was much easier to use than ÕIS 1. Non-student testers said, that software is easy to use. 5 out of 6 testers also said, that they liked design and colors of application.
