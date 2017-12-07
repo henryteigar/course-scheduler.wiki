@@ -20,3 +20,5 @@ Summary graph is shown on the following screenshot. Y-scale is response time in 
 [Link to full size image](https://imgur.com/a/7DJLI)
 
 ## Usability testing
+
+For usability testing we had 6 users, 3 students currently studying in University and 3 non-students. The goal of testing was to see whether students, who already have experience in registering for subjects and using ÕIS 1 in general will find new registration approach easier and more comfortable than previous. Also we wanted to see whether users, who have not yet used ÕIS 1 and don't know about registration for courses will be able to figure out how to use our software (The idea is that first year students should feel confident and comfortable using this software). 
