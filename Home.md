@@ -32,4 +32,5 @@
 * **4th iteration** - Deadline: 11th of December 2017
     * [Non-functional requirements verification](https://github.com/henryteigar/course-scheduler/wiki/Non-functional-requirements-verification)
     * [Internal accceptance testing](https://github.com/henryteigar/course-scheduler/wiki/Internal-accceptance-testing)
+    * [Peer review response](https://github.com/henryteigar/course-scheduler/wiki/Peer-review-response)
 
