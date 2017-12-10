@@ -1,0 +1,1 @@
+For acceptance testing we used [Selenium IDE](https://addons.mozilla.org/en-US/firefox/addon/selenium-ide/).
