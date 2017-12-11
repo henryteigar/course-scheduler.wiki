@@ -7,8 +7,19 @@ As OIS1 and OIS2 teams had delays in development pace, we didn't yet get the nec
 * John Doe - Studies computer science - (username: john; password: john)
 * Jane Doe - Studies economics - (username: jane; password: jane)
 
+**Background**
+* The application is fast-forwarded into spring registration period.
+* For demo data limitations, you can only search courses that are opened for registration in spring.
 
-
+**What has been added:**
+* Huge dataset of real ÕIS1 data clone. We added over 7000 lines of data to our database.
+* Login system
+* Timetable week selection mode in timetable header.
+* Info about conflicting weeks in timetable header.
+* Possibility to lock groups in drafts table.
+* Possibility to automatically add fit draft courses to timetable
+*  aaaas
+* Possibility to register to all draft courses at once via the "Register draft courses" button under timetable.
 
 ## 3rd iteration
 **Live demo:** http://course-scheduler.me:3000  
