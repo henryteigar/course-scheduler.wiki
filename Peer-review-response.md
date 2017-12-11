@@ -4,7 +4,7 @@
    * Once detailed search has been used, it can be hidden but not turned off again - Bug has been fixed. Detailed search can now be hidden.
 
 ## Design issues
-   * Placement of "add to draft" and "register... " buttons creates unused space while search results are compressed - We decided not to fix this issue, since our design will be changed later when integrated with ÕIS 2.
+   * Placement of "add to draft" and "register... " buttons creates unused space while search results are compressed - Good point, but we decided not to fix this issue, since it is not our primary target right now and there are lots of other points to develop. 
 
 ## Antipatterns
    * /spec folder contains tests, even though there is a separate folder /test for tests. - Test folder contains only automated tests, that are automatically run by software. /spec folder has templates for subjects and test data.
