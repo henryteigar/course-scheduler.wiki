@@ -9,3 +9,6 @@ User (Student)
 2. Student clicks on “Remove from timetable” button ([see Remove button](https://i.imgur.com/dgReoEo.png))
 #### Alternative scenarios
 If no courses are selected, button “Remove from draft”  is inactive
+
+tasks: [#25](../issues/25), [#114](../issues/114)  
+tests: [#80](../issues/80)  
