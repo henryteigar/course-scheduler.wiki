@@ -16,6 +16,8 @@ As OIS1 and OIS2 teams had delays in development pace, we didn't yet get the nec
 **What has been added:**
 * Huge dataset of real ÕIS1 data clone. We added over 7000 lines of data to our database.
 * Login system
+  * Logging out is done via clicking the profile picture in the upper right and then click sign out.
+  * There is also a settings button, but this is just for placeholder and doesn't do anything.
 * Timetable week selection mode in timetable header.
 * Info about conflicting weeks in timetable header.
 * Possibility to lock groups in drafts table.
