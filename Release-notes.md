@@ -1,5 +1,9 @@
 ## 4rd iteration
 **Live demo:** http://course-scheduler.me:3000
+**Basic information:**
+As OIS1 and OIS2 teams had delays in development pace, we didn't yet get the necessary API access for real data. So we instead generated again thousands of lines of demo data and all functional requirements that mention about using real data, will use demo data instead.
+
+ ** sss
 
 
 ## 3rd iteration
