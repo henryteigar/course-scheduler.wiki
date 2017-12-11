@@ -50,14 +50,14 @@ For the second method we used manual testing.
 
 Test1:  
     * Log in the system using test credidentials  
-    * Type "prog" in the search bar
-    * Click on "Search" button
-    * Add a tick to course "Programming in C++" 
+    * Type "prog" in the search bar  
+    * Click on "Search" button  
+    * Add a tick to course "Programming in C++"  
     * Click on "Register to chosen courses" button   
-    * Select group "1. rühm" 
-    * Click "Register" button
-    * Course "Programming in C++" appeared in Registered courses table
-    * Course "Programming in C++" occurrences appeared in the Timetable
-    * Click the red cross after the course "Programming in C++" in the Registered courses table
-    * Course "Programming in C++" disappeared from the Registered courses table
-    * Course "Programming in C++" occurrences disappeared from the Timetable
+    * Select group "1. rühm"  
+    * Click "Register" button  
+    * Course "Programming in C++" appeared in Registered courses table  
+    * Course "Programming in C++" occurrences appeared in the Timetable  
+    * Click the red cross after the course "Programming in C++" in the Registered courses table  
+    * Course "Programming in C++" disappeared from the Registered courses table  
+    * Course "Programming in C++" occurrences disappeared from the Timetable  
