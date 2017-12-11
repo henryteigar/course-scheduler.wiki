@@ -11,5 +11,5 @@ User (Student)
 #### Alternative scenarios
 no alternative scenarios
 
-tasks: [#2](../issues/2)  
+tasks: [#2](../issues/2), [#72](../issues/72), [#93](../issues/93)  
 tests: [#74](../issues/74)  
