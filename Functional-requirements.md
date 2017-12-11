@@ -31,7 +31,6 @@ As of now, we have only one user role: "Student". There is a possibility that ad
       * Subject EAP count
       * Number of students registered to the course
       * Students preference of the group he wants to attend
-      * Students preference of teacher
 15. In container with selected subjects in draft timetable student should be able to select what group he wants to attend ([UC-12](https://github.com/henryteigar/course-scheduler/wiki/Use-Case-12))
 16. In container with selected subjects in draft timetable student should be able to select which teacher practices he wishes to attend. ([UC-13](https://github.com/henryteigar/course-scheduler/wiki/Use-Case-13))
 17. In container with selected subjects in draft timetable student should be able to remove subjects from draft timetable ([UC-14](https://github.com/henryteigar/course-scheduler/wiki/Use-Case-14))
