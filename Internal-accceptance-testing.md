@@ -6,7 +6,7 @@ For acceptance testing we used [Selenium IDE](https://addons.mozilla.org/en-US/f
 
 To use Selenium test we had make recordings of typical user actions in our applications. Actions that we recorded were:  
 
-test1:
+test1:  
     * Log in the system using test credidentials  
     * Select Obligatory courses  
     * Select random course from there  
@@ -14,7 +14,7 @@ test1:
     * Select random group by clicking on drop down list  
     * Click register button   
 
-test2:
+test2:  
     * Log in the system using test credidentials  
     * Type in Finants  
     * Select random course from there  
@@ -22,7 +22,7 @@ test2:
     * Select random group by clicking on drop down list  
     * Click register button   
 
-test3:
+test3:  
     * Log in the system using test credidentials  
     * Select random course from registered courses  
     * Click on red cross to unregister   
