@@ -6,7 +6,7 @@ Student should be able to see registered courses or courses on draft timetable i
 User (Student)
 #### Main scenario
 1. Student scrolls down to proper place
-2. Visual timetable shows following information: ([See visual timetable](https://i.imgur.com/js7VUT2.png))
+2. Visual timetable shows following information: ([See visual timetable](https://i.imgur.com/vBP5l2r.png))
     * Name of subjects
     * Group you are registered to
     * Time and place of lectures and practices (Lectures and practices are made in different color for better User interface)
