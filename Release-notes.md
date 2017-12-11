@@ -2,6 +2,7 @@
 **Live demo:** http://course-scheduler.me:3000
 **Basic information:**
 As OIS1 and OIS2 teams had delays in development pace, we didn't yet get the necessary API access for real data. So we instead generated again thousands of lines of demo data and all functional requirements that mention about using real data, will use demo data instead.
+**Also as ÕIS 2 development is far from ending, then also we are going to continue developing our application in tight collaboration with ÕIS2 team. So all the bugs/inconveniences will be fixed during the following months. **
 
 **Demo users**
 * John Doe - Studies computer science - (username: john; password: john)
@@ -21,6 +22,12 @@ As OIS1 and OIS2 teams had delays in development pace, we didn't yet get the nec
 * Possibility to automatically add fit draft courses to timetable
   * The "Put automatically to timetable" button acts like shuffle button at the moment. It doesn't find just the occurrences with no conflicts at the moment. When one is pleased with current conflicts/no conflicts, then he should proceed to register to all courses.
 * Possibility to register to all draft courses at once via the "Register draft courses" button under timetable.
+
+**Things to consider:**
+* Not all filters in detailed search have all the same values as in real ÕIS. 
+* Registrated persons count under courses does not change because we are using demo data. As we will anyways start using real ÕIS api that handles these kinds of state updates itself, then there was no point in doing this ourselves.
+* As we created so much demo data, there is always a chance that some of the data can be accidentally corrupted, which can result in errors in application. Mind that, this is just because of the missing/corrupt data. It is very very hard to self recreate a huge database, so I hope in case of such errors, it is reasonable.
+
 
 ## 3rd iteration
 **Live demo:** http://course-scheduler.me:3000  
