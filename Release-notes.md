@@ -42,6 +42,7 @@ As OIS1 and OIS2 teams had delays in development pace, we didn't yet get the nec
 **Known bugs that will be fixed during the later development**
 * If user clicks certain buttons too fast, data may get corrupted or misdisplayed. For example if clicking filters to fast, wrong results may be shown in certain cases.
 * In timetable courses occurrences that overlap, are upon of each other. This is a visual problem and not part of core functionality.
+* There are tiny visual bugs in different browsers, but this doesn't affect core functionality.
 
 ## 3rd iteration
 **Live demo:** http://course-scheduler.me:3000  
