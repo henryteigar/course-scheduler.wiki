@@ -6,8 +6,8 @@ Student should be able to add courses to the draft timetable
 #### Primary actor
 User (Student)
 #### Main scenario
-1. User selects subject that he wants to register from subject list by clicking on corresponding checkbox. ([See search window](https://i.imgur.com/JSRfBce.png))
-2. User clicks on "add course to draft table" button ([See button](https://i.imgur.com/Ocb85NF.png))
+1. User selects subject that he wants to register from subject list by clicking on corresponding checkbox. ([See search window](https://i.imgur.com/IaG9K1s.png))
+2. User clicks on "add course to draft table" button ([See button](https://i.imgur.com/4CNx7mI.png))
 3. Selected course is added to drafttable.
 
 #### Alternative scenarios
