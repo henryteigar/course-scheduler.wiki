@@ -1,0 +1,1 @@
+For 4th iteration we added couple of extra tests for our API ([see previous iteration testing](https://github.com/henryteigar/course-scheduler/wiki/Testing)). We added extra tests for user endpoint. From 4-th iteration our application is user specific (has multiple users and requires logging in), we also made test account to run tests from that.
