@@ -85,3 +85,34 @@ Test2:
     * Course "Programming in C++" occurrences disappeared from the Timetable  
     * Click on the Boy icon in the top right corner  
     * Click "Sign out"  
+
+Test3:
+    * Log in the system using test credidentials  
+    * Type "prog" in the search bar  
+    * Click on "Search" button  
+    * Add a tick to course "Programming in C++"  
+    * Click on "Add to draft" button   
+    * Course "Programming in C++" appeared in "Courses in draft" table    
+    * Click "Put automatically to timetable" button  
+    * Course "Programming in C++" occurrences appeared in the Timetable, but with a lighter background color  
+    * Click "Register draft courses" button  
+    * Course "Programming in C++" appeared in "Registered courses" table  
+    * Course "Programming in C++" disappeared from the "Courses in draft" table  
+    * Click the red cross after the course "Programming in C++" in the "Registered courses" table  
+    * Course "Programming in C++" disappeared from the "Registered courses" table  
+    * Course "Programming in C++" occurrences disappeared from the Timetable  
+    * Click on the Boy icon in the top right corner  
+    * Click "Sign out"  
+
+Test4:
+    * Log in the system using test credidentials  
+    * Type "prog" in the search bar  
+    * Click on "Search" button  
+    * Add a tick to course "Programming in C++"  
+    * Click on "Add to draft" button   
+    * Course "Programming in C++" appeared in "Courses in draft" table  
+    * Add a tick to course "Programming in C++" in "Courses in draft" table  
+    * Click "Remove from draft" button  
+    * Course "Programming in C++" disappeared from the "Courses in draft" table  
+    * Click on the Boy icon in the top right corner  
+    * Click "Sign out"  
