@@ -1,1 +1,20 @@
-For acceptance testing we used [Selenium IDE](https://addons.mozilla.org/en-US/firefox/addon/selenium-ide/).
+## Introduction
+
+For acceptance testing we used [Selenium IDE](https://addons.mozilla.org/en-US/firefox/addon/selenium-ide/). Since Selenium IDE can only be used in in Mozilla Firefox version 54 or lower and a lot of methods are deprecated.
+
+## Method
+
+To use Selenium test we had make recordings of typical user actions in our applications. Actions that we recorded were:
+    * Log in the system using test credidentials
+    * Select Obligatory courses
+    * Select random course from there
+    * Click on "Register to chosen courses" button
+    * Select random group by clicking on drop down list
+    * Click register button
+
+After that we used Selenium to test whether subject appeared in visual timetable
+
+## Results
+
+Since Selenium IDE does not work on latest Firefox version, we had to adjust some recordings to make tests more reproducible.
+After all tests were done we made machine to repeat them. All tests passed.
