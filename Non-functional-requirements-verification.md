@@ -22,6 +22,7 @@ Summary graph is shown on the following screenshot. Y-scale is response time in 
 ## CSS Validation:
 According to jigsaw.w3.org we have 0 CSS mistakes.
 ![](https://jigsaw.w3.org/css-validator/images/vcss)
+[Link to verification](https://jigsaw.w3.org/css-validator/validator?uri=course-scheduler.me%3A3000&profile=css3&usermedium=all&warning=1&vextwarning=&lang=en)
 
 ## Usability testing
 
