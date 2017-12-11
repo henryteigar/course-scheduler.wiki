@@ -13,7 +13,6 @@ User (Student)
 2. Student types name of Subject he wants to register
 3. Search results are shown
 #### Alternative scenarios
-* If there is no such course, software tells: “No courses found”
 * If student makes typo, software wont find course.
 
 tasks: [#54](../issues/54)  
