@@ -8,6 +8,7 @@ As OIS1 and OIS2 teams had delays in development pace, we didn't yet get the nec
 **Demo users**
 * John Doe - Studies computer science - (username: john; password: john)
 * Jane Doe - Studies economics - (username: jane; password: jane)
+* 3rd testing user - Studies computer science - (username: test; password: test)
 
 **Background**
 * The application is fast-forwarded into spring registration period.
