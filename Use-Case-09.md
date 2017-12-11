@@ -15,5 +15,5 @@ User (Student)
 #### Alternative scenarios
 * If student makes typo, software wont find course.
 
-tasks: [#54](../issues/54)  
+tasks: [#54](../issues/54), [#45](../issues/45), [#46](../issues/46)  
 tests: [#74](../issues/74)  
