@@ -1,5 +1,5 @@
 #### Description
-in search window student should be able to see more information about the course by hovering over it. ([See search window](https://i.imgur.com/JSRfBce.png))
+in search window student should be able to see more information about the course by hovering over it. ([See search window](https://i.imgur.com/IaG9K1s.png))
 #### Preconditions
 * Student has typed in course name into search tab 
 * There are some results shown in window
