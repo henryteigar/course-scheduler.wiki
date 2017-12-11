@@ -6,7 +6,7 @@ Student should be able to register to all courses in visual draft timetable at t
 #### Primary actor
 User (Student)
 #### Main scenario
-1. User clicks on "Register to courses" button ([See button](https://i.imgur.com/22GqV1T.png))
+1. User clicks on "Register to courses" button ([See button](https://i.imgur.com/ShbcQ2H.png))
 2. User is registered to selected courses
 #### Alternative scenarios
 * If User doesn't have any courses in draft timetable "Register to courses" button is inactive
