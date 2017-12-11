@@ -45,8 +45,7 @@ As of now, we have only one user role: "Student". There is a possibility that ad
       * Course cancellation deadline
 
 22. In registered subjects container student should be able to unregister from courses ([UC-3](https://github.com/henryteigar/course-scheduler/wiki/Use-Case-03))
-23. In registered subjects container student should be able to see, how many EAP-s he has taken
-24. Student should be able to see registered courses or courses on draft timetable in a visual representation of timetable. ([UC-15](https://github.com/henryteigar/course-scheduler/wiki/Use-Case-15))
-25. In visual draft timetable student should be able to change subjects time by dragging subject to available slots. Available slot should be shown by software. ([UC-16](https://github.com/henryteigar/course-scheduler/wiki/Use-Case-16))
-26. In visual draft timetable student should be able to see the difference between lectures and practices. ([UC-15](https://github.com/henryteigar/course-scheduler/wiki/Use-Case-15))
-27. In visual draft timetable student should be notified if subjects overlap. ([UC-15](https://github.com/henryteigar/course-scheduler/wiki/Use-Case-15))
+23. Student should be able to see registered courses or courses on draft timetable in a visual representation of timetable. ([UC-15](https://github.com/henryteigar/course-scheduler/wiki/Use-Case-15))
+24. In visual draft timetable student should be able to change subjects time by dragging subject to available slots. Available slot should be shown by software. ([UC-16](https://github.com/henryteigar/course-scheduler/wiki/Use-Case-16))
+25. In visual draft timetable student should be able to see the difference between lectures and practices. ([UC-15](https://github.com/henryteigar/course-scheduler/wiki/Use-Case-15))
+26. In visual draft timetable student should be notified if subjects overlap. ([UC-15](https://github.com/henryteigar/course-scheduler/wiki/Use-Case-15))
