@@ -6,7 +6,7 @@ In visual draft timetable student should be able to change subjects time by drag
 #### Primary actor
 User (Student)
 #### Main scenario
-1. Student clicks and holds on subject (represented as box in visual timetable) he wants to change time of. ([See visual timetable](https://i.imgur.com/js7VUT2.png))
+1. Student clicks and holds on subject (represented as box in visual timetable) he wants to change time of. ([See visual timetable](https://i.imgur.com/vBP5l2r.png))
 2. Software shows available slots where student can put his subject
 3. Student drags subject into available slot.
 4. Subjects time is changed
