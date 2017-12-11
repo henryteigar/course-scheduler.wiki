@@ -19,6 +19,7 @@ As OIS1 and OIS2 teams had delays in development pace, we didn't yet get the nec
 * Login system
   * Logging out is done via clicking the profile picture in the upper right and then click sign out.
   * There is also a settings button, but this is just for placeholder and doesn't do anything.
+  * In the login dialog, the field validation system has also been added.
 * Timetable week selection mode in timetable header.
 * Info about conflicting weeks in timetable header.
 * Possibility to lock groups in drafts table.
