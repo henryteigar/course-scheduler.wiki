@@ -13,5 +13,5 @@ User (Student)
 #### Alternative scenarios
 If no groups are available or group is predefined by lecturer, lock button is inactive.
 
-tasks: [#22](../issues/22), [#59](../issues/59)  
+tasks: [#22](../issues/22), [#59](../issues/59), [#114](../issues/114) , [#119](../issues/119) 
 tests: [#80](../issues/80)
