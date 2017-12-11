@@ -18,7 +18,7 @@ As OIS1 and OIS2 teams had delays in development pace, we didn't yet get the nec
 * Info about conflicting weeks in timetable header.
 * Possibility to lock groups in drafts table.
 * Possibility to automatically add fit draft courses to timetable
- * aaaas
+  * aaaas
 * Possibility to register to all draft courses at once via the "Register draft courses" button under timetable.
 
 ## 3rd iteration
