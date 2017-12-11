@@ -36,3 +36,13 @@
 * Duration: ~60min
 * Attendees: Client, Henry, Janar, Karl
 * Technical discussion about ÕIS 1 API endpoints
+
+### 12.11
+* Duration: ~60min
+* Attendees: Client, Henry
+* Technical discussion about ÕIS 2 API endpoints
+
+### 20.11
+* Duration: ~60min
+* Attendees: Client, Henry
+* Technical discussion about ÕIS in general
