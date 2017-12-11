@@ -3,7 +3,9 @@
 **Basic information:**
 As OIS1 and OIS2 teams had delays in development pace, we didn't yet get the necessary API access for real data. So we instead generated again thousands of lines of demo data and all functional requirements that mention about using real data, will use demo data instead.
 
-* ss
+**Demo users**
+* John Doe - Studies computer science - (username: john; password: john)
+* Jane Doe - Studies economics - (username: jane; password: jane)
 
 
 
