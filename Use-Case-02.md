@@ -7,7 +7,7 @@ Student should be able to register to courses open for registration
 User (Student)
 #### Main scenario
 1. User selects a course he wants to register from a courses list by clicking on a corresponding checkbox. ([See search window](https://i.imgur.com/IaG9K1s.png))
-2. User clicks on "register to selected courses" button ([See button](https://i.imgur.com/0SdpPwd.png))
+2. User clicks on "register to chosen courses" button ([See button](https://i.imgur.com/0SdpPwd.png))
 3. User is registered to subject.
 #### Alternative scenarios
 * User can also add subject to draft timetable by clicking "Add to draft" button. ([UC-4](https://github.com/henryteigar/course-scheduler/wiki/Use-cases#use-case-4)) ([See add to draft button](https://i.imgur.com/4CNx7mI.png))
