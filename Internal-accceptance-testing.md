@@ -5,12 +5,12 @@ For acceptance testing we used [Selenium IDE](https://addons.mozilla.org/en-US/f
 ## Method
 
 To use Selenium test we had make recordings of typical user actions in our applications. Actions that we recorded were:
-    * Log in the system using test credidentials
-    * Select Obligatory courses
-    * Select random course from there
-    * Click on "Register to chosen courses" button
-    * Select random group by clicking on drop down list
-    * Click register button
+    * Log in the system using test credidentials  
+    * Select Obligatory courses  
+    * Select random course from there  
+    * Click on "Register to chosen courses" button   
+    * Select random group by clicking on drop down list  
+    * Click register button   
 
 After that we used Selenium to test whether subject appeared in visual timetable
 
