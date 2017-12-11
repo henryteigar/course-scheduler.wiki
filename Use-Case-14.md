@@ -8,4 +8,4 @@ User (Student)
 1. Student marks course he wants to remove by clicking on corresponding checkbox (Student can select more than one subject)
 2. Student clicks on “Remove from timetable” button ([see Remove button](https://i.imgur.com/dgReoEo.png))
 #### Alternative scenarios
-If no courses are selected, button “Remove from timetable”  is inactive
+If no courses are selected, button “Remove from draft”  is inactive
