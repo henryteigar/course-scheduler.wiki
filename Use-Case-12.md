@@ -1,5 +1,5 @@
 #### Description
-in draft timetable student should be able to select what group he wants to attend ([See draft timetable](https://i.imgur.com/Nsbxiiu.png))
+in draft timetable student should be able to select what group he wants to attend ([See draft timetable](https://i.imgur.com/0Nt1Lfj.png))
 #### Preconditions
 * Student has added courses to draft table
 #### Primary actor
