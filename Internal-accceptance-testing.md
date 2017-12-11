@@ -64,7 +64,7 @@ Test1:
     * Click on the Boy icon in the top right corner  
     * Click "Sign out"  
 
-Test2:
+Test2:  
     * Log in the system using test credidentials  
     * Type "prog" in the search bar  
     * Click on "Search" button  
@@ -86,7 +86,7 @@ Test2:
     * Click on the Boy icon in the top right corner  
     * Click "Sign out"  
 
-Test3:
+Test3:  
     * Log in the system using test credidentials  
     * Type "prog" in the search bar  
     * Click on "Search" button  
@@ -104,7 +104,7 @@ Test3:
     * Click on the Boy icon in the top right corner  
     * Click "Sign out"  
 
-Test4:
+Test4:  
     * Log in the system using test credidentials  
     * Type "prog" in the search bar  
     * Click on "Search" button  
