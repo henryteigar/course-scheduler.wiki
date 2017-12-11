@@ -14,6 +14,11 @@ To use Selenium test we had make recordings of typical user actions in our appli
 
 After that we used Selenium to test whether subject appeared in visual timetable
 
+Screenshots of tests created:
+![](https://i.imgur.com/O8OYdBu.png)
+![](https://i.imgur.com/RYuDYjI.png)
+![](https://i.imgur.com/52ilOyG.png)
+
 ## Results
 
 Since Selenium IDE does not work on latest Firefox version, we had to adjust some recordings to make tests more reproducible.
