@@ -27,7 +27,7 @@ test3:
     * Select random course from registered courses  
     * Click on red cross to unregister   
 
-After that we used Selenium to test whether subject appeared in visual timetable
+After that we used Selenium to test whether subject appeared or dissapeared in visual timetable
 
 Screenshots of tests created:
 ![](https://i.imgur.com/O8OYdBu.png)
