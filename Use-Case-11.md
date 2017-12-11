@@ -1,5 +1,5 @@
 #### Description
-in draft timetable student should be able to add subject directly to visual timetable ([See draft timetable](https://i.imgur.com/Nsbxiiu.png))
+in draft timetable student should be able to add subject directly to visual timetable ([See draft timetable](https://i.imgur.com/0Nt1Lfj.png))
 #### Preconditions
 * Student has added courses to draft table
 #### Primary actor
