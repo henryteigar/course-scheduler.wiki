@@ -1,5 +1,5 @@
 ## Bugs
-   * Both obligatory and elective filters show all courses - This bug was fixed in 4th iterations
+   * Both obligatory and elective filters show all courses - This bug was fixed in 4th iteration
    * When user searches something with filter "all" and then switches to another filter, results are shown based on that search - This bug was also fixed
    * Once detailed search has been used, it can be hidden but not turned off again - Bug has been fixed. Detailed search can now be hidden.
 
