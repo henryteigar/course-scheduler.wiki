@@ -5,7 +5,7 @@ Student should be able to search courses
 #### Primary actor
 User (Student)
 #### Main scenario
-1. Student clicks on search bar ([See search window](https://i.imgur.com/JSRfBce.png))
+1. Student clicks on search bar ([See search window](https://i.imgur.com/IaG9K1s.png))
 2. Student types name of Subject he wants to register
 3. Search results are shown. Search results contain:
       * Name of the course
