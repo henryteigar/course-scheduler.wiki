@@ -6,7 +6,7 @@ Student should have additional search
 User (Student)
 #### Main scenario
 1. Student has 4 possible options (can click on 4 buttons) ([See additional search options](https://i.imgur.com/pY771Ns.png))
-* Student clicks regular search (is clicked by default)
+* Student clicks regular search over all courses (is clicked by default)
 * Student clicks personal search (personal search contains subjects, that student has chosen in his curricula)
 * Student clicks on compulsory search (compulsory search contains only subjects that are compulsory for student)
 * Student clicks on elective search (elective search contains only elective subjects)
