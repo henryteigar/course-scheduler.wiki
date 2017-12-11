@@ -33,6 +33,7 @@ As OIS1 and OIS2 teams had delays in development pace, we didn't yet get the nec
 * As we created so much demo data, there is always a chance that some of the data can be accidentally corrupted, which can result in errors in application. Mind that, this is just because of the missing/corrupt data. It is very very hard to self recreate a huge database, so I hope in case of such errors, it is reasonable.
 
 **Explanations and inconsistencies with functional requirements**
+[Functional-requirements](https://github.com/henryteigar/course-scheduler/wiki/Functional-requirements)
 * Functional requirement nr 7: As creating descriptive etc. information for each course manually is almost impossible, so currently as we are using demo data, we disabled the functionality to be able to see more information about the course by hovering over the course
 * Functional requirement nr 9: Just to be clear, that user is able to change group after registration by cancelling the registration and reregister to course. In the future, this will become more convenient.
 * Functional requirement nr 15: We decided to remove the option to lock draft also by lecturer because, lecturer will be seen anyway under the course.
