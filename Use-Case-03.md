@@ -7,12 +7,9 @@ Student should be able to unregister from courses
 #### Primary actor
 User (Student)
 #### Main scenario
-1. User clicks on subject in registered subjects window ([See registered subjects window](https://i.imgur.com/SqPSf58.png))
-2. Additional window is opened
-3. User clicks on "Unregister from course" button
-4. Confirmation window with text "Are you sure you want to unregister from this course?" pops out
-5. User clicks on "yes" button
-6. User is removed from registered course.
+1. User scrolls down to registered subjects window ([See registered subjects window](https://i.imgur.com/SqPSf58.png))
+2. User clicks on red cross of the corresponding subject he wants to unregister from ([See red cross](https://i.imgur.com/mofkRJz.png))
+3. User is removed from registered course.
 #### Alternative scenarios
 * If user clicks "no" in confirmation window, confirmation window is closed and he is redirected back to subjects list menu
 
