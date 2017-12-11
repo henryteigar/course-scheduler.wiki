@@ -33,6 +33,7 @@ As OIS1 and OIS2 teams had delays in development pace, we didn't yet get the nec
 * Functional requirement nr 7: As creating descriptive etc. information for each course manually is almost impossible, so currently as we are using demo data, we disabled the functionality to be able to see more information about the course by hovering over the course
 * Functional requirement nr 9: Just to be clear, that user is able to change group after registration by cancelling the registration and reregister to course. In the future, this will become more convenient.
 * Functional requirement nr 15: We decided to remove the option to lock draft also by lecturer because, lecturer will be seen anyway under the course.
+* Functional requirement nr 25: As the dragging function is also considered extra feature, we didn't put our time at this moment into this feature. This will be completed in the feature.
 
 **Known bugs that will be fixed during the later development**
 * If user clicks certain buttons too fast, data may get corrupted or misdisplayed. For example if clicking filters to fast, wrong results may be shown in certain cases.
