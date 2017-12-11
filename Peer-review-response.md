@@ -14,4 +14,6 @@
 
 ## Additional
    * There are no overlapping lesson times in example data - More data was added in 4th iteration
+   * Assumed information about student in UC-6 is "some data that doesn't update" mentioned under known bugs, otherwise it's an issue - This feature will be added later.
+
 
