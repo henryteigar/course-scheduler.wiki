@@ -22,6 +22,7 @@ As OIS1 and OIS2 teams had delays in development pace, we didn't yet get the nec
   * There is a lock icon in drafts table in rows where there is a course wit multiple groups.
 * Possibility to automatically add fit draft courses to timetable
   * The "Put automatically to timetable" button acts like shuffle button at the moment. It doesn't find just the occurrences with no conflicts at the moment. When one is pleased with current conflicts/no conflicts, then he should proceed to register to all courses.
+  * Courses with no group selection will be put to timetable itself without the need to click this button.
 * Possibility to register to all draft courses at once via the "Register draft courses" button under timetable.
 
 **Things to consider:**
