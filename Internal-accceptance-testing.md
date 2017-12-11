@@ -2,7 +2,7 @@
 
 For acceptance testing we used [Selenium IDE](https://addons.mozilla.org/en-US/firefox/addon/selenium-ide/). Since Selenium IDE can only be used in in Mozilla Firefox version 54 or lower and a lot of methods are deprecated.
 
-## Method
+## Method 1
 
 To use Selenium test we had make recordings of typical user actions in our applications. Actions that we recorded were:  
 
@@ -43,4 +43,7 @@ Since we are using real ÕIS data, there is a lot of incomplete data, so there w
 
 Some issues found:
     * Some courses don't have groups and after registering it messes up interface
+
+## Method 2
+For the second method we used manual testing. 
  
