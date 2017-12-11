@@ -45,5 +45,13 @@ Some issues found:
     * Some courses don't have groups and after registering it messes up interface
 
 ## Method 2
+
 For the second method we used manual testing. 
- 
+
+Test1:  
+    * Log in the system using test credidentials  
+    * Select Obligatory courses  
+    * Select course with groups from there  
+    * Click on "Register to chosen courses" button   
+    * Select random group by clicking on drop down list  
+    * Click register button   
