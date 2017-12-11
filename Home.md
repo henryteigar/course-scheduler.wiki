@@ -33,4 +33,5 @@
     * [Non-functional requirements verification](https://github.com/henryteigar/course-scheduler/wiki/Non-functional-requirements-verification)
     * [Internal accceptance testing](https://github.com/henryteigar/course-scheduler/wiki/Internal-accceptance-testing)
     * [Peer review response](https://github.com/henryteigar/course-scheduler/wiki/Peer-review-response)
+    * [Release notes](https://github.com/henryteigar/course-scheduler/wiki/Release-notes)
 
