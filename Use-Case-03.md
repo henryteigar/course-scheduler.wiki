@@ -11,7 +11,6 @@ User (Student)
 2. User clicks on red cross of the corresponding subject he wants to unregister from ([See red cross](https://i.imgur.com/mofkRJz.png))
 3. User is removed from registered course.
 #### Alternative scenarios
-* If user clicks "no" in confirmation window, confirmation window is closed and he is redirected back to subjects list menu
-
+* No alternative scenarios
 tasks: [#25](../issues/25)  
 tests: [#79](../issues/79)
