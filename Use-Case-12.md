@@ -7,10 +7,9 @@ User (Student)
 #### Main scenario
 1. Student clicks on Lock symbol 
 2. Additional window is opened 
-3. Student clicks on drop down list with all possibilities
-4. Student selects what group he wants to attend.
-5. Student presses OK
-6. Group has been changed
+3. Student selects what group he wants to attend by clicking on corresponding checkbox
+4. Student presses Lock groups
+5. Group has been changed
 #### Alternative scenarios
 If no groups are available or group is predefined by lecturer, lock button is inactive.
 
