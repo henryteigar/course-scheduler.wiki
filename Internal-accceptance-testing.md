@@ -23,3 +23,9 @@ Screenshots of tests created:
 
 Since Selenium IDE does not work on latest Firefox version, we had to adjust some recordings to make tests more reproducible.
 After all tests were done we made machine to repeat them. All tests passed.
+
+Since we are using real ÕIS data, there is a lot of incomplete data, so there were some minor issues
+
+Some issues found:
+    * Some courses don't have groups and after registering it messes up interface
+ 
